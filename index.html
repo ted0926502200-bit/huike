@@ -160,8 +160,42 @@ dialog::backdrop{background:rgba(42,21,32,.55)}
 #fdlg-b ul{padding:0;margin:14px 0 0;list-style:none}
 #fdlg-b li{padding:9px 0 9px 28px;border-top:1px solid var(--line);position:relative}
 #fdlg-b li::before{content:"";position:absolute;left:4px;top:18px;width:12px;height:7px;border-left:2.5px solid var(--rose);border-bottom:2.5px solid var(--rose);transform:rotate(-45deg)}
-#fdlg-b .shot{margin-top:18px}
-#fdlg-b .phones{margin:18px auto 0}
+#fdlg-b .shot{margin:0}
+#fdlg-b .phones{margin:0 auto;width:100%}
+.pro{display:inline-block;margin-left:8px;font-size:13px;font-weight:700;color:var(--ink);border:1.5px solid var(--ink);border-radius:99px;padding:1px 10px;vertical-align:2px}
+/* illustrations in pop-ups */
+.ill{margin-top:18px;background:var(--blush);border-radius:18px;padding:18px;display:flex;flex-wrap:wrap;gap:16px;justify-content:center;align-items:flex-start}
+.mini{width:300px;max-width:100%;background:#1b1116;border-radius:28px;padding:8px}
+.mini .screen{border-radius:22px}
+.mini .msgs{min-height:0;padding:12px 10px 14px}
+.mini .m{max-width:88%}
+.mini .m time{display:none}
+.card{width:300px;max-width:100%;background:#fff;color:#1d1d1f;border-radius:16px;border:1px solid #ecd9e0;overflow:hidden;font-size:14px;line-height:1.5}
+.card .h{background:#c8325f;color:#fff;padding:10px 14px;font-weight:700}
+.card .r{display:flex;justify-content:space-between;gap:10px;padding:8px 14px;border-top:1px solid #f1e4e9}
+.card .r b{white-space:nowrap}
+.card .hi{background:#fff4f7;color:#9c2149;font-weight:700}
+.card .bt{margin:10px 14px 14px;background:#c8325f;color:#fff;border-radius:10px;text-align:center;padding:8px;font-weight:700}
+.tk{width:300px;max-width:100%;display:grid;grid-template-columns:1fr 92px;background:#fff;color:#1d1d1f;border-radius:16px;overflow:hidden;border:1px solid #ecd9e0}
+.tk .l{padding:14px 16px}
+.tk .l b{display:block;font-size:17px}
+.tk .l span{font-size:13px;color:#76606b}
+.tk .v{background:#c8325f;color:#fff;display:grid;place-items:center;text-align:center;font-weight:900;font-size:22px;line-height:1.1;border-left:2px dashed #fff}
+.tk .v small{display:block;font-size:12px;font-weight:500}
+.shotx{width:120px;flex:none;background:#f4f6f9;border:1px solid #dfe3ea;border-radius:12px;padding:10px;text-align:center;font-size:12px;color:#4b5260}
+.shotx b{display:block;color:#1f8a5b;font-size:15px;margin:4px 0}
+.wk{width:100%;max-width:520px;background:#fff;color:#1d1d1f;border-radius:14px;overflow-x:auto;border:1px solid #ecd9e0;font-size:13px}
+.wk table{width:100%;border-collapse:collapse}
+.wk th,.wk td{padding:7px 6px;border-top:1px solid #f1e4e9;text-align:center;white-space:nowrap}
+.wk th{background:#fff4f7;font-weight:700}
+.wk td:first-child,.wk th:first-child{text-align:left;padding-left:12px}
+.s1{background:#fde3ea;color:#9c2149;border-radius:6px;padding:1px 6px}
+.s2{background:#dbe7fb;color:#2952a3;border-radius:6px;padding:1px 6px}
+.off{color:#b3a1aa}
+.ph{display:flex;flex-direction:column;gap:6px;width:220px;background:#fff;color:#1d1d1f;border-radius:14px;padding:14px;border:1px solid #ecd9e0;font-size:14px}
+.ph small{color:#76606b}
+.ph b{font-size:18px;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.illnote{width:100%;text-align:center;font-size:13px;color:var(--mute);margin-top:-4px}
 /* pricing */
 .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px;align-items:stretch}
 .plan{border:1.5px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;background:var(--card)}
@@ -307,6 +341,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
           <li>後台預約表、老師班表</li>
           <li>LINE 線上預約頁</li>
           <li>定金、前一天提醒、候補</li>
+          <li>自動提醒客人回訪</li>
           <li>顧客資料、預約紀錄</li>
           <li>從舊系統搬家匯入</li>
         </ul>
@@ -329,7 +364,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
         <div class="price">$1,990 <small>／月</small></div>
         <span class="note">預約版的全部，再加上：</span>
         <ul>
-          <li>結帳、儲值、課程卡、點數</li>
+          <li>結帳、儲值、課程卡</li>
+          <li>紅利點數、優惠券、刮刮樂</li>
           <li>業績分析、薪資單</li>
           <li>櫃檯流水帳、月利潤表</li>
           <li>打卡出勤</li>
@@ -405,7 +441,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     coin:'<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5v9M9.5 10a2.5 2 0 0 1 2.5-1.5c1.5 0 2.5.7 2.5 1.7 0 2.3-5 1.3-5 3.6 0 1 1 1.7 2.5 1.7a2.5 2 0 0 0 2.5-1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
     people:'<circle cx="9" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="9" r="2.4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M15 14.5a4.5 4.5 0 0 1 6 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
     box:'<path d="M4 8l8-4 8 4v8l-8 4-8-4Z M4 8l8 4 8-4M12 12v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+    gift:'<rect x="3.5" y="9" width="17" height="11.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 9h18M12 9v11.5M12 9c-1-3-5-4.5-5.5-2S10 9 12 9Zm0 0c1-3 5-4.5 5.5-2S14 9 12 9Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+    ticket:'<path d="M3.5 7.5h17v3a2 2 0 0 0 0 3v3h-17v-3a2 2 0 0 0 0-3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 8v9" stroke="currentColor" stroke-width="2" stroke-dasharray="2 2"/>',
+    star:'<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+    back:'<path d="M5 12a7 7 0 1 0 2.1-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 4v4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
     lock:'<rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2"/>'
+  };
+  const chat = (name, msgs) => `<div class="mini"><div class="screen"><div class="chead"><div class="av">花</div><div><b>${name}</b><small>LINE 官方帳號</small></div></div><div class="msgs">${msgs}</div></div></div>`;
+  const S = (t) => `<div class="m s">${t}</div>`, C = (t) => `<div class="m c">${t}</div>`;
+  const shop = '花漾美甲美睫';
+  const ILL = {
+    chat: chat(shop, C('請問卸甲多少錢？') + S('您好～本店卸甲 $200、他店卸甲 $300 起。要順便幫您約時間嗎？') + C('週六下午可以嗎') + S('週六（12/12）下午還有：<div class="slots"><i>13:00</i><i class="on">15:30</i><i>16:00</i></div>') + C('15:30') + '<div class="ok"><div class="h">已幫您預約</div><div class="r"><span>12/12（六）15:30</span><span>米拉老師</span></div></div>'),
+    bell: chat(shop, S('林小姐您好～提醒您明天 12/9（三）15:00 在一店有預約：手部 貓眼法式（小雨）。麻煩回覆「確認」讓我們知道您會到 🙏') + C('確認') + S('收到～明天見 💕')) + chat(shop, S('您候補的 12/10（四）19:00 剛好有空位了！要幫您約嗎？<div class="slots"><i class="on">幫我約</i><i>不用了</i></div>')),
+    back: chat(shop, S('陳小姐您好～距離上次做指甲（10/28）已經 40 天囉，凝膠差不多該卸甲或換新款了 💅 需要幫您預約嗎？') + C('好啊，這週六可以嗎？') + S('週六還有 14:00、16:30，要約哪個時間呢？')) + `<div class="card"><div class="h">該聯絡的客人</div><div class="r"><span>常客好久沒來</span><b>12 位</b></div><div class="r"><span>只來過一次</span><b>8 位</b></div><div class="r"><span>儲值快用完</span><b>5 位</b></div><div class="bt">發優惠券給這些客人</div></div>`,
+    gift: `<div class="card"><div class="h">${shop}・消費明細</div><div class="r"><span>手部 貓眼法式</span><b>$1,399</b></div><div class="r"><span>他店卸甲</span><b>$300</b></div><div class="r"><span>實付</span><b>$1,699</b></div><div class="r hi"><span>這次獲得紅利</span><b>+4 點</b></div><div class="r"><span>　消費 $1,699</span><b>+3</b></div><div class="r"><span>　線上預約</span><b>+1</b></div><div class="r"><span>目前點數</span><b>26 點</b></div><div class="r"><span>可折抵</span><b>20 點折 $200</b></div></div>`,
+    ticket: `<div style="display:flex;flex-direction:column;gap:12px;width:300px;max-width:100%"><div class="tk"><div class="l"><b>聖誕回饋券</b><span>美甲造型適用・2027/1/10 前有效</span></div><div class="v">折<br>$300</div></div><div class="tk"><div class="l"><b>好久不見券</b><span>全項目・30 天內有效</span></div><div class="v">9 折<small>回來就送</small></div></div></div>` + chat(shop, S('王小姐您好～送您一張「好久不見券」9 折，30 天內有效，結帳時跟店員說就能用 🎁') + C('優惠券') + S('您目前可以用的券：<br>・好久不見券 9 折（1/6 前）')),
+    coin: `<div class="card"><div class="h">12/9（三）15:00 周小姐</div><div class="r"><span>手部 鏡面凝膠</span><b>小雨</b></div><div class="r"><span>定金</span><b>$500 待確認</b></div><div style="display:flex;gap:12px;padding:12px 14px;align-items:center"><div class="shotx">轉帳截圖<b>轉帳成功</b>$500<br>末五碼 12345</div><span style="font-size:13px;color:#76606b">客人在 LINE 傳的截圖，直接顯示在這筆預約上</span></div><div class="bt">✓ 收到定金</div></div><div class="card"><div class="h">客人取消時</div><div class="r"><span>24 小時前取消</span><b>定金保留下次用</b></div><div class="r"><span>24 小時內取消</span><b>依規則扣定金</b></div><div class="r"><span>部分扣</span><b>扣 $300、保留 $200</b></div></div>`,
+    people: `<div class="wk"><table><tr><th>老師</th><th>一</th><th>二</th><th>三</th><th>四</th><th>五</th><th>六</th><th>日</th></tr><tr><td>Amy</td><td><span class="s1">一店</span></td><td><span class="s1">一店</span></td><td class="off">休</td><td><span class="s1">一店</span></td><td><span class="s1">一店</span></td><td><span class="s2">二店</span></td><td class="off">休</td></tr><tr><td>Kiki</td><td><span class="s2">二店</span></td><td class="off">休</td><td><span class="s2">二店</span></td><td><span class="s2">二店</span></td><td><span class="s1">一店</span></td><td><span class="s1">一店</span></td><td><span class="s2">二店</span></td></tr><tr><td>小雨</td><td><span class="s1">一店</span></td><td><span class="s1">一店</span></td><td><span class="s1">一店</span></td><td class="off">休</td><td class="off">休</td><td><span class="s1">一店</span></td><td><span class="s1">一店</span></td></tr><tr><td>米拉（兼職）</td><td class="off">—</td><td>18–23</td><td class="off">—</td><td>18–23</td><td class="off">—</td><td>13–22</td><td class="off">—</td></tr></table><div style="padding:10px 12px;border-top:1px solid #f1e4e9;color:#76606b">Kiki 週五早上二店、晚上一店，中間自動空 30 分鐘車程</div></div>`,
+    box: `<div class="card" style="width:340px"><div class="h">從舊系統匯入・預覽</div><div class="r"><span>顧客</span><b>312 位</b></div><div class="r"><span>儲值餘額</span><b>$186,500</b></div><div class="r"><span>未來預約</span><b>48 筆</b></div><div class="r hi"><span>跟舊系統對帳</span><b>金額相符 ✓</b></div><div class="r"><span>匯入前自動備份</span><b>可以復原</b></div><div class="bt">確認匯入</div></div>`,
+    lock: `<div class="ph"><small>老闆、店長看到</small><b>0912-345-678</b><small>陳小姐・儲值會員</small></div><div class="ph"><small>店員看到</small><b>0912-***-678</b><small>陳小姐・儲值會員</small></div><div class="card"><div class="h">操作紀錄</div><div class="r"><span>14:02 小雨</span><b>改期 #128</b></div><div class="r"><span>13:40 Kiki</span><b>收到定金 #131</b></div><div class="r"><span>11:15 店長</span><b>調整保留定金</b></div></div>`
   };
   const F = [
     { ic:'chat', t:'24 小時自動回覆 LINE', q:'手在做指甲，訊息回不了', soon:true,
@@ -422,6 +476,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     { ic:'bell', t:'定金、提醒、候補', q:'放鳥、臨時取消，時段白白空掉',
       d:'預約要付定金才算成功，前一天自動傳 LINE 提醒客人確認。',
       li:['預約成功自動傳 LINE 通知','前一天自動提醒，客人按一下就確認','有人取消，自動通知排候補的客人補上','多次取消或遲到的客人會被標出來'] },
+    { ic:'back', t:'自動提醒客人回訪', q:'老客人很久沒來也沒人發現',
+      d:'客人做完美甲、接完睫毛，過一段時間自動傳 LINE 提醒該卸甲、該補睫了。',
+      li:['美甲、美睫各自設定幾天後提醒（例如美甲 40 天、美睫 20 天）','客人已經約了下一次，就不會再提醒','後台列出「該聯絡的客人」：常客好久沒來、只來過一次、儲值快用完','可以挑出 2～3 個月沒來的客人，直接發優惠券請他們回來'] },
+    { ic:'gift', t:'紅利點數', pro:true, q:'讓客人多來、多花一點',
+      d:'結帳自動累積點數，點數夠了下次結帳直接折抵。',
+      li:['照你的規則送點，例如每消費 $500 送 1 點','當月壽星、第一次儲值、線上預約都能多送','介紹朋友、IG 打卡可以手動加點','點數折抵分級距，例如 20 點折 $200','結帳後傳給客人的消費小卡，會寫這次拿到幾點'] },
+    { ic:'ticket', t:'優惠券', pro:true, q:'節日活動、拉回老客人',
+      d:'自己設定券的種類，發給特定客人，結帳時直接套用。',
+      li:['折金額、打折都可以，能限定項目和使用期限','一次發給全部會員、當月壽星或久沒來的客人，發之前先看人數','發券時自動傳 LINE 通知客人','客人在 LINE 傳「優惠券」就能看到自己的券','現場出示的券也能在結帳時直接選'] },
+    { ic:'star', t:'刮刮樂', pro:true, q:'結帳完給客人一點驚喜',
+      d:'客人結帳後收到一張 LINE 刮刮樂，用手指刮開看獎品。',
+      li:['獎項和中獎機率自己設定（點數、優惠券或謝謝光臨）','刮中的點數、優惠券自動存進客人帳戶','可以設定有效天數，過期就不能刮','取消結帳時，還沒刮的刮刮樂自動作廢'],
+      img:'<div class="phones"><img src="img/scratch-1.jpg" alt="刮刮樂：刮開前"><img src="img/scratch-2.jpg" alt="刮刮樂：刮開後抽到紅利 50 點"></div>' },
     { ic:'coin', t:'定金對帳', q:'每筆定金都要翻截圖對',
       d:'客人傳的轉帳截圖直接掛在那筆預約上，一鍵確認收到。',
       li:['取消時保留、部分扣、沒收都照你的規則自動算','保留的定金下次預約自動折抵','一張截圖付好幾筆預約，自動分攤'] },
@@ -436,11 +503,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       li:['店員看不到完整的客人手機號碼','每個人做了什麼都有操作紀錄','資料每天自動備份'] }
   ];
   const list = document.getElementById('flist');
-  list.innerHTML = F.map((f, i) => `<button type="button" class="fi" data-i="${i}"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[f.ic]}</svg></span><span><b>${f.t}${f.soon ? '<span class="soon">搶先登記</span>' : ''}</b><small>${f.q}</small></span><span class="go" aria-hidden="true">›</span></button>`).join('');
+  list.innerHTML = F.map((f, i) => `<button type="button" class="fi" data-i="${i}"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[f.ic]}</svg></span><span><b>${f.t}${f.soon ? '<span class="soon">搶先登記</span>' : ''}${f.pro ? '<span class="pro">店務版</span>' : ''}</b><small>${f.q}</small></span><span class="go" aria-hidden="true">›</span></button>`).join('');
   const dlg = document.getElementById('fdlg');
   const open = (f) => {
     document.getElementById('fdlg-t').textContent = f.t;
-    document.getElementById('fdlg-b').innerHTML = `<p>${f.d}</p><ul>${f.li.map(x => `<li>${x}</li>`).join('')}</ul>${f.img || ''}${f.soon ? '<p class="note" style="margin-top:14px">AI 自動回覆是加購，目前開放少數店家搶先使用。</p>' : ''}`;
+    document.getElementById('fdlg-b').innerHTML = `<p>${f.d}</p><ul>${f.li.map(x => `<li>${x}</li>`).join('')}</ul><div class="ill">${f.img || ILL[f.ic] || ''}<p class="illnote">示意畫面，店名和客人都是範例</p></div>${f.soon ? '<p class="note" style="margin-top:14px">AI 自動回覆是加購，目前開放少數店家搶先使用。</p>' : ''}${f.pro ? '<p class="note" style="margin-top:14px">這項包含在店務版（即將推出），要搭配回客的結帳一起用。</p>' : ''}`;
     if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
     dlg.scrollTop = 0;
   };
