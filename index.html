@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Cpath fill=%27%23c8325f%27 fill-rule=%27evenodd%27 d=%27M24 8h52a16 16 0 0 1 16 16v38a16 16 0 0 1-16 16H44L24 94V78a16 16 0 0 1-16-16V24A16 16 0 0 1 24 8Zm4 18v34h44V26Z%27/%3E%3Crect x=%2740%27 y=%2736%27 width=%2720%27 height=%2714%27 rx=%274%27 fill=%27%232a1520%27/%3E%3C/svg%3E">
+<title>回客 官網</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap">
+<style>
+/* VOICE occasion: a warm, confident landing page for nail and lash salon owners
+   IDEA a polish bottle label + the LINE chat on the owner's phone: the work is in the hand, the reply is in the chat
+   PICTURE a phone showing a late-night chat answered and booked, beside a nail-polish bottle in the brand lacquer
+   COLOUR white ground, lacquer rose dominant, blush support, deep plum ink, one green for "已預約"
+   TYPE Noto Serif TC 900 for titles + Noto Sans TC for text
+   LAYOUT laptop: hero title over a full-width rose band holding the phone; phone: title, phone, buttons */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#170d12);
+--ink:light-dark(#2a1520,#f8e9ef);
+--mute:light-dark(#76606b,#c9aab7);
+--rose:light-dark(#c8325f,#e5577f);
+--roseD:light-dark(#9c2149,#c8325f);
+--blush:light-dark(#ffe6ee,#2b1520);
+--blush2:light-dark(#fff4f7,#211118);
+--line:light-dark(#f0d5de,#3d2430);
+--ok:light-dark(#1f8a5b,#43c189);
+--card:light-dark(#ffffff,#1f1218)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Noto Serif TC","Noto Sans TC",serif;line-height:1.15;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5.2vw,58px);font-weight:900}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:900}
+h3{font-size:21px;font-weight:700}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(48px,7vw,96px)}
+.note{font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--rose);font-size:17px;white-space:nowrap}
+.btn.p{background:var(--rose);color:#fff}
+.btn.p:hover{background:var(--roseD);border-color:var(--roseD)}
+.btn.g{background:transparent;color:var(--rose)}
+.btn.g:hover{background:var(--blush)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Noto Serif TC",serif;font-weight:900;font-size:24px;text-decoration:none}
+.logo svg{width:34px;height:34px}
+nav .links{display:flex;gap:22px;margin-left:auto;font-size:16px}
+nav .links a{text-decoration:none;color:var(--mute)}
+nav .links a:hover{color:var(--rose)}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:760px){nav .links{display:none}nav .btn{margin-left:auto}}
+/* hero */
+.hero{padding-top:clamp(36px,5vw,64px)}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 48px;align-items:end}
+.hero .lead{font-size:19px;color:var(--mute);margin-top:18px;max-width:34em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:14px;color:var(--mute)}
+.hero .facts span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--rose);margin-right:7px;vertical-align:2px}
+.stage{margin-top:40px;background:var(--rose);position:relative;overflow:hidden}
+.stage .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px) minmax(0,1fr);gap:28px;align-items:center;padding-block:44px 0}
+.stage .side{color:#fff}
+.stage .side b{display:block;font-family:"Noto Serif TC",serif;font-size:clamp(28px,3vw,40px);line-height:1.1}
+.stage .side p{font-size:15px;opacity:.9;margin-top:6px}
+.stage .side .row{padding:18px 0;border-top:1px solid rgba(255,255,255,.35)}
+.stage .side .row:first-child{border-top:0}
+@media(max-width:900px){.bottle{display:none}}
+.bottle{position:absolute;right:-20px;bottom:-10px;width:min(26vw,300px);opacity:.1;pointer-events:none}
+@media(max-width:900px){.hero .top{grid-template-columns:minmax(0,1fr);align-items:start}.stage .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stage .phone{grid-column:1/-1;grid-row:1}.stage .side .row:first-child{border-top:1px solid rgba(255,255,255,.35)}}
+@media(max-width:560px){.stage .wrap{grid-template-columns:minmax(0,1fr)}}
+/* phone mock */
+.phone{justify-self:center;width:100%;max-width:340px;background:#1b1116;border-radius:40px 40px 0 0;padding:12px 12px 0;box-shadow:0 -2px 0 rgba(255,255,255,.15) inset}
+.screen{background:#eef1f6;border-radius:30px 30px 0 0;overflow:hidden;color:#1d1d1f;font-size:14px;line-height:1.5}
+.bar{display:flex;justify-content:space-between;padding:10px 20px 4px;font-size:12px;font-weight:700}
+.chead{display:flex;align-items:center;gap:10px;padding:8px 14px 10px;background:#fff;border-bottom:1px solid #e3e6ec}
+.av{width:34px;height:34px;border-radius:50%;background:var(--rose);display:grid;place-items:center;color:#fff;font-weight:900;font-size:14px;flex:none}
+.chead b{font-size:15px}
+.chead small{display:block;color:#6a7280;font-size:12px}
+.msgs{padding:14px 12px 18px;display:flex;flex-direction:column;gap:9px;min-height:440px}
+.day{align-self:center;font-size:11px;background:#d9dde5;color:#4b5260;border-radius:99px;padding:1px 10px}
+.m{max-width:82%;padding:8px 12px;border-radius:18px;position:relative}
+.m.c{align-self:flex-end;background:#c9f0b8;border-bottom-right-radius:6px}
+.m.s{align-self:flex-start;background:#fff;border-bottom-left-radius:6px}
+.m time{position:absolute;bottom:2px;font-size:10px;color:#8a909c;white-space:nowrap}
+.m.c time{left:-34px}.m.s time{right:-34px}
+.slots{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
+.slots i{font-style:normal;border:1.5px solid var(--rose);color:#b02a55;border-radius:99px;padding:1px 10px;font-weight:700;font-size:13px}
+.slots i.on{background:#c8325f;color:#fff}
+.ok{align-self:flex-start;background:#fff;border-radius:16px;overflow:hidden;width:82%;border:1px solid #e3e6ec}
+.ok div{padding:8px 12px}
+.ok .h{background:#1f8a5b;color:#fff;font-weight:700}
+.ok .r{display:flex;justify-content:space-between;gap:8px;font-size:13px;border-top:1px solid #eef0f3}
+.typing{align-self:flex-start;background:#fff;border-radius:18px;padding:10px 14px;display:flex;gap:4px}
+.typing span{width:7px;height:7px;border-radius:50%;background:#b8bdc7;animation:tp 1.2s infinite}
+.typing span:nth-child(2){animation-delay:.2s}.typing span:nth-child(3){animation-delay:.4s}
+@keyframes tp{0%,60%,100%{opacity:.3}30%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.typing span{animation:none}html{scroll-behavior:auto}}
+.cap{color:#fff;opacity:.85;font-size:13px;text-align:center;padding:10px 0 16px}
+/* pains */
+.pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:36px}
+.pain{background:var(--card);padding:24px 24px 26px}
+.pain .q{color:var(--mute);font-size:15px}
+.pain h3{margin:8px 0 8px}
+.pain p{font-size:15.5px}
+.pain .tag{display:inline-block;margin-top:12px;font-size:13px;background:var(--blush);color:var(--roseD);border-radius:99px;padding:2px 10px;font-weight:700}
+:root[data-theme=dark] .pain .tag{color:#ffb3c8}
+@media(max-width:900px){.pains{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pains{grid-template-columns:minmax(0,1fr)}}
+/* payback */
+.pay{background:var(--blush)}
+.pay .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.pay .big{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(56px,8vw,96px);line-height:1;color:var(--rose);white-space:nowrap}
+.pay p{margin-top:14px}
+.bars{background:var(--card);border-radius:20px;padding:24px;border:1px solid var(--line)}
+.bars .r{display:grid;grid-template-columns:6.5em minmax(0,1fr) 6.5em;gap:12px;align-items:center;padding:9px 0}
+.bars .l{font-size:15px;white-space:nowrap}
+.bars .t{height:26px;background:var(--blush2);border-radius:6px;overflow:hidden}
+.bars .f{height:100%;background:var(--rose);border-radius:6px}
+.bars .f.fee{background:var(--mute)}
+.bars .v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bars .sep{border-top:1px dashed var(--line);margin:6px 0}
+@media(max-width:820px){.pay .grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.bars .r{grid-template-columns:5.2em minmax(0,1fr) 5.6em;gap:8px}.bars{padding:16px}}
+/* features */
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:40px;align-items:center;margin-top:56px}
+.feat.rev{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.feat.rev .txt{order:2}
+.feat ul{padding:0;margin:16px 0 0;list-style:none}
+.feat li{padding:9px 0 9px 28px;border-top:1px solid var(--line);position:relative;font-size:16px}
+.feat li::before{content:"";position:absolute;left:4px;top:18px;width:12px;height:7px;border-left:2.5px solid var(--rose);border-bottom:2.5px solid var(--rose);transform:rotate(-45deg)}
+.shot{border-radius:16px;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(80,20,40,.45);background:#fff}
+.phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:560px;justify-self:center}
+.phones img{border-radius:22px;border:6px solid #1b1116}
+.soon{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:#c8325f;box-shadow:0 0 0 2px light-dark(#ffe6ee,#4a1f30);border-radius:99px;padding:2px 10px;vertical-align:4px;margin-left:6px}
+@media(max-width:860px){.feat,.feat.rev{grid-template-columns:minmax(0,1fr)}.feat.rev .txt{order:0}}
+/* feature list + pop-up */
+.flist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.fi{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;text-align:left;width:100%;min-height:76px;padding:14px 18px;border:1.5px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.fi:hover{border-color:var(--rose);background:var(--blush2)}
+.fi:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.fi .ic{width:44px;height:44px;border-radius:12px;background:var(--blush);display:grid;place-items:center;color:var(--rose)}
+.fi .ic svg{width:24px;height:24px}
+.fi b{display:block;font-size:17px}
+.fi small{display:block;color:var(--mute);font-size:14px;line-height:1.4}
+.fi .go{color:var(--rose);font-size:22px}
+.fi .soon{margin-left:8px;font-size:13px;vertical-align:2px;padding:3px 12px}
+@media(max-width:700px){.flist{grid-template-columns:minmax(0,1fr)}}
+dialog{border:0;border-radius:22px;padding:0;width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 32px);background:var(--bg);color:var(--ink);box-shadow:0 30px 80px -20px rgba(40,10,20,.5)}
+dialog::backdrop{background:rgba(42,21,32,.55)}
+.dhead{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;background:var(--bg);border-bottom:1px solid var(--line);z-index:1}
+.dhead button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer;flex:none}
+#fdlg-b{padding:18px 20px 24px}
+#fdlg-b p{color:var(--mute)}
+#fdlg-b ul{padding:0;margin:14px 0 0;list-style:none}
+#fdlg-b li{padding:9px 0 9px 28px;border-top:1px solid var(--line);position:relative}
+#fdlg-b li::before{content:"";position:absolute;left:4px;top:18px;width:12px;height:7px;border-left:2.5px solid var(--rose);border-bottom:2.5px solid var(--rose);transform:rotate(-45deg)}
+#fdlg-b .shot{margin-top:18px}
+#fdlg-b .phones{margin:18px auto 0}
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px;align-items:stretch}
+.plan{border:1.5px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;background:var(--card)}
+.plan.main{border:2.5px solid var(--rose);box-shadow:0 20px 40px -28px rgba(200,50,95,.6)}
+.plan .k{font-size:15px;color:var(--mute);font-weight:700}
+.plan .price{font-family:"Noto Serif TC",serif;font-weight:900;font-size:44px;line-height:1.1;margin:8px 0 2px;white-space:nowrap}
+.plan .price small{font-size:16px;font-family:"Noto Sans TC",sans-serif;color:var(--mute);font-weight:500}
+.plan ul{list-style:none;padding:0;margin:16px 0 20px;font-size:15.5px;flex:1}
+.plan li{padding:6px 0;border-top:1px solid var(--line)}
+.plan .btn{width:100%}
+.plan.dim{background:var(--blush2)}
+.terms{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.terms span{background:var(--blush);border-radius:99px;padding:6px 14px;font-size:15px;font-weight:500}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+/* move + faq */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+details{border-top:1px solid var(--line);padding:14px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:30px;align-items:center}
+summary::after{content:"+";color:var(--rose);font-size:24px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin-top:8px;color:var(--mute);font-size:16px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:20px 0 0}
+.steps li{counter-increment:s;padding:12px 0 12px 52px;position:relative;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:12px;width:36px;height:36px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;font-weight:900}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+/* final */
+.final{background:var(--rose);color:#fff;text-align:left}
+.final .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.final .btn.p{background:#fff;color:var(--roseD);border-color:#fff}
+.final .btn.g{color:#fff;border-color:#fff}
+.final .btn.g:hover{background:rgba(255,255,255,.12)}
+footer{padding:28px 0 40px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="回客 首頁">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#c8325f" fill-rule="evenodd" d="M24 8h52a16 16 0 0 1 16 16v38a16 16 0 0 1-16 16H44L24 94V78a16 16 0 0 1-16-16V24A16 16 0 0 1 24 8Zm4 18v34h44V26Z"/><rect x="40" y="36" width="20" height="14" rx="4" fill="currentColor"/></svg>
+      回客
+    </a>
+    <div class="links">
+      <a href="#features">功能</a>
+      <a href="#pricing">價格</a>
+      <a href="#faq">常見問題</a>
+    </div>
+    <a class="btn p" href="#trial">免費試用 30 天</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap top">
+    <div>
+      <h1>老師專心做指甲，<br>LINE 交給回客</h1>
+      <p class="lead">客人問價錢、問空檔、問地址，這些簡單又冗長的訊息，回客 24 小時幫你秒回，直接約好時間、收好定金。一則都不漏，也不用放下手上的客人。</p>
+    </div>
+    <div>
+      <div class="cta">
+        <a class="btn p" href="#trial">免費試用 30 天</a>
+        <a class="btn g" href="#contact">加 LINE 聊聊</a>
+      </div>
+      <div class="facts"><span>不按老師人數收費</span><span>開通費 0 元</span><span>月繳不綁約</span></div>
+    </div>
+  </div>
+
+  <div class="stage" aria-label="示意：半夜客人傳 LINE，回客直接約好">
+    <svg class="bottle" viewBox="0 0 200 320" aria-hidden="true"><rect x="70" y="0" width="60" height="90" rx="10" fill="#fff"/><path d="M30 120c0-17 13-30 30-30h80c17 0 30 13 30 30v170c0 17-13 30-30 30H60c-17 0-30-13-30-30z" fill="#fff"/></svg>
+    <div class="wrap">
+      <div class="side">
+        <div class="row"><b>23:42</b><p>老師都下班了，客人傳來訊息。</p></div>
+        <div class="row"><b>3 秒</b><p>回客照你的價目和規定回覆，列出真的空著的時段。</p></div>
+      </div>
+      <div class="phone">
+        <div class="screen">
+          <div class="bar"><span>23:43</span><span>5G ▮▮▮</span></div>
+          <div class="chead"><div class="av">花</div><div><b>花漾美甲美睫</b><small>通常馬上回覆</small></div></div>
+          <div class="msgs">
+            <span class="day">今天</span>
+            <div class="m c">請問明天晚上還能做貓眼嗎？要卸甲<time>23:42</time></div>
+            <div class="m s">您好～明天（週二）晚上還有這幾個時段，手部貓眼 $1,100、卸甲 $200 起，大約 2 小時：
+              <div class="slots"><i>19:00</i><i class="on">20:30</i><i>21:00</i></div><time>23:42</time></div>
+            <div class="m c">20:30 可以！<time>23:43</time></div>
+            <div class="ok">
+              <div class="h">已幫您預約</div>
+              <div class="r"><span>12/8（二）20:30</span><span>小雨老師</span></div>
+              <div class="r"><span>手部貓眼＋卸甲</span><span>定金 $500</span></div>
+            </div>
+            <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="side">
+        <div class="row"><b>0 則漏掉</b><p>客訴、特殊狀況自動轉給真人，店員手機收到通知。</p></div>
+        <div class="row"><b>隔天早上</b><p>老師打開預約表，新客人已經排好、定金也對好了。</p></div>
+      </div>
+    </div>
+    <p class="cap">示意對話，店名和老師都是範例</p>
+  </div>
+</header>
+
+<section class="band" id="features">
+  <div class="wrap">
+    <h2>回客能幫你做什麼</h2>
+    <p class="lead" style="color:var(--mute);margin-top:10px;max-width:40em">一間台中美甲美睫店每天在用、一路改出來的系統。點一項看詳細說明和畫面。</p>
+    <div class="flist" id="flist"></div>
+    <p class="note" style="margin-top:14px">畫面為示範資料，客人姓名都是範例。</p>
+  </div>
+</section>
+<dialog id="fdlg" aria-labelledby="fdlg-t">
+  <div class="dhead"><h3 id="fdlg-t"></h3><button type="button" id="fdlg-x" aria-label="關閉">✕</button></div>
+  <div id="fdlg-b"></div>
+</dialog>
+
+<section class="band pay">
+  <div class="wrap grid">
+    <div>
+      <h2>多接一單就回本</h2>
+      <div class="big" style="margin-top:18px">$990<span style="font-size:.32em;color:var(--mute);font-family:'Noto Sans TC',sans-serif;font-weight:500"> ／月</span></div>
+      <p>一個美甲客人平均一單一千多元，每個月只要因為「有人馬上回」多接到一個客人，月費就賺回來了。<br>可是半夜、下班、老師在忙的時候傳來的訊息，一個月真的只有一則嗎？</p>
+    </div>
+    <div class="bars" role="img" aria-label="每個月多接幾單，跟月費 990 元相比">
+      <div class="r"><span class="l">月費</span><div class="t"><div class="f fee" id="b0"></div></div><span class="v">$990</span></div>
+      <div class="sep"></div>
+      <div id="rows"></div>
+      <p class="note" style="margin-top:10px">以一單 $1,300 估算（例如手部貓眼加卸甲），每間店的客單價不同。</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="band" id="pricing" style="background:var(--blush2)">
+  <div class="wrap">
+    <h2>一間店一個價，老師再多也不加錢</h2>
+    <div class="plans">
+      <div class="plan main">
+        <span class="k">預約版・現在開放</span>
+        <div class="price">$990 <small>／月</small></div>
+        <span class="note">年繳 $9,900（等於送 2 個月）</span>
+        <ul>
+          <li>後台預約表、老師班表</li>
+          <li>LINE 線上預約頁</li>
+          <li>定金、前一天提醒、候補</li>
+          <li>顧客資料、預約紀錄</li>
+          <li>從舊系統搬家匯入</li>
+        </ul>
+        <a class="btn p" href="#trial">免費試用 30 天</a>
+      </div>
+      <div class="plan">
+        <span class="k">AI 自動回覆・加購</span>
+        <div class="price">＋$990 <small>／月</small></div>
+        <span class="note">含每月 1,000 則 AI 回覆，超過每 1,000 則 ＋$600</span>
+        <ul>
+          <li>LINE 24 小時自動回覆</li>
+          <li>聊天裡直接查空檔、約好</li>
+          <li>收定金截圖、改期、加項目</li>
+          <li>特殊狀況轉真人</li>
+        </ul>
+        <a class="btn g" href="#contact">搶先登記</a>
+      </div>
+      <div class="plan dim">
+        <span class="k">店務版・即將推出</span>
+        <div class="price">$1,990 <small>／月</small></div>
+        <span class="note">預約版的全部，再加上：</span>
+        <ul>
+          <li>結帳、儲值、課程卡、點數</li>
+          <li>業績分析、薪資單</li>
+          <li>櫃檯流水帳、月利潤表</li>
+          <li>打卡出勤</li>
+        </ul>
+        <a class="btn g" href="#contact">有興趣先問問</a>
+      </div>
+    </div>
+    <div class="terms"><span>開通費 0 元</span><span>不按老師人數</span><span>月繳不綁約</span><span>多一間分店 ＋$600／月</span><span>代設定服務 $3,000（選購）</span></div>
+    <p class="note" style="margin-top:14px">價格為暫定，以正式報價為準。</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div id="trial">
+      <h2>開始只要三步</h2>
+      <ol class="steps">
+        <li><b>加 LINE 告訴我們你的店</b><br><span style="color:var(--mute)">幾位老師、幾間店、現在用什麼系統。</span></li>
+        <li><b>我們幫你把價目和老師設定好</b><br><span style="color:var(--mute)">舊系統的顧客和未來預約一起搬過來。</span></li>
+        <li><b>免費用 30 天</b><br><span style="color:var(--mute)">不用綁信用卡，覺得好用再付費。</span></li>
+      </ol>
+      <p style="margin-top:18px;background:var(--blush);border-radius:16px;padding:16px 18px"><b>創始店家募集中：</b>前 3 家前 3 個月免費，之後永久 7 折，換你每週給我們一點使用回饋。</p>
+    </div>
+    <div id="faq">
+      <h2>常見問題</h2>
+      <div style="margin-top:20px">
+        <details open><summary>要換掉我現在的 LINE 官方帳號嗎？</summary><p>不用。接在你現在的官方帳號上，客人加的好友、聊天紀錄都還在。</p></details>
+        <details><summary>老師很多，價錢會變貴嗎？</summary><p>不會。一間店一個月費，5 位老師、10 位老師都一樣。</p></details>
+        <details><summary>要下載 App 嗎？</summary><p>不用。後台用瀏覽器開，手機、平板、電腦都可以；客人在 LINE 裡就能預約。</p></details>
+        <details><summary>店員會看到客人的電話嗎？</summary><p>可以設定。店員帳號看不到完整手機號碼，老闆和店長才看得到，每個人做了什麼也有操作紀錄。</p></details>
+        <details><summary>AI 會不會亂回客人？</summary><p>AI 只照你設定的價目和規定回答，不確定的、客訴的會轉給真人，並通知店員。你也可以隨時一鍵暫停。</p></details>
+        <details><summary>可以開發票、刷卡嗎？</summary><p>目前還不行，建議發票和刷卡先留在原本的系統，預約交給回客。</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band final" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>今晚的訊息，讓回客幫你回</h2>
+      <p style="margin-top:10px;opacity:.9">加 LINE 跟我們聊聊你的店，我們會幫你看適不適合。</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px">
+      <a class="btn p" href="#contact">加 LINE 聊聊</a>
+      <a class="btn g" href="#trial">免費試用 30 天</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 回客　美甲美睫預約與 LINE 自動回覆</span>
+  </div>
+</footer>
+
+<script>
+{
+  const per = 1300, fee = 990, max = 10 * per;
+  const rows = [1, 3, 5, 10];
+  document.getElementById('b0').style.width = (fee / max * 100) + '%';
+  document.getElementById('rows').innerHTML = rows.map(n =>
+    `<div class="r"><span class="l">多接 ${n} 單</span><div class="t"><div class="f" style="width:${n * per / max * 100}%"></div></div><span class="v">$${(n * per).toLocaleString()}</span></div>`
+  ).join('');
+}
+
+{
+  const I = {
+    chat:'<path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-4 3v-3H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+    phone:'<rect x="7" y="2.5" width="10" height="19" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 18h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+    cal:'<rect x="3.5" y="5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+    bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15Z M10 20.5h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>',
+    coin:'<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5v9M9.5 10a2.5 2 0 0 1 2.5-1.5c1.5 0 2.5.7 2.5 1.7 0 2.3-5 1.3-5 3.6 0 1 1 1.7 2.5 1.7a2.5 2 0 0 0 2.5-1.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+    people:'<circle cx="9" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="9" r="2.4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M15 14.5a4.5 4.5 0 0 1 6 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+    box:'<path d="M4 8l8-4 8 4v8l-8 4-8-4Z M4 8l8 4 8-4M12 12v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+    lock:'<rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2"/>'
+  };
+  const F = [
+    { ic:'chat', t:'24 小時自動回覆 LINE', q:'手在做指甲，訊息回不了', soon:true,
+      d:'照你的價目、款式、規定回答客人，直接查空檔、約好時間。半夜傳來的訊息也不會等到隔天。',
+      li:['照店家自己的價目和定金規定回答，不亂開價','聊天裡直接查空檔、約好、收定金截圖','客人臨時改期、加項目，自動重算時間和定金','客訴或特殊狀況轉給真人，店員接手後自動停下','老闆可以隨時一鍵暫停'] },
+    { ic:'phone', t:'線上預約頁', q:'客人不想聊天，只想自己選',
+      d:'在 LINE 圖文選單放一個按鈕，客人點開就能預約，不用下載 App。',
+      li:['項目、加購、卸甲延甲照你的價目表顯示','月曆標出哪天快滿了，只看得到真的能約的時間','夜間時段自動加價','會員價、儲值金、保留的定金自動帶入'],
+      img:'<div class="phones"><img src="img/book-items.jpg" alt="線上預約頁：選項目"><img src="img/book-time.jpg" alt="線上預約頁：選時間"></div>' },
+    { ic:'cal', t:'後台預約表', q:'一眼看完每位老師的今天',
+      d:'電腦、平板、手機都能用，點空白格子直接新增，點預約就能改期或取消。',
+      li:['按老師分欄，斜線是老師沒上班的時間','定金收了沒、是不是新客、指定客，一看就知道','兩間店可以一起看，也可以分開看'],
+      img:'<img class="shot" src="img/calendar.jpg" alt="後台預約表：按老師分欄的一天">' },
+    { ic:'bell', t:'定金、提醒、候補', q:'放鳥、臨時取消，時段白白空掉',
+      d:'預約要付定金才算成功，前一天自動傳 LINE 提醒客人確認。',
+      li:['預約成功自動傳 LINE 通知','前一天自動提醒，客人按一下就確認','有人取消，自動通知排候補的客人補上','多次取消或遲到的客人會被標出來'] },
+    { ic:'coin', t:'定金對帳', q:'每筆定金都要翻截圖對',
+      d:'客人傳的轉帳截圖直接掛在那筆預約上，一鍵確認收到。',
+      li:['取消時保留、部分扣、沒收都照你的規則自動算','保留的定金下次預約自動折抵','一張截圖付好幾筆預約，自動分攤'] },
+    { ic:'people', t:'老師班表、兩間店', q:'老師兩間店跑、兼職時間不固定',
+      d:'每位老師有自己的班表和會做的項目，系統排客人時會自動避開。',
+      li:['兩店之間自動留車程時間','老師不做的項目不會被排到','營業到凌晨、夜間加價都算得出來','老師可以用手機看自己的班表'] },
+    { ic:'box', t:'一鍵搬家', q:'想換系統，舊資料搬不過來',
+      d:'從舊系統匯入顧客、儲值餘額和未來預約，換過來第一天就能用。',
+      li:['匯入前先預覽，確認沒問題才寫入','匯入前自動備份，可以復原','我們可以代你設定（選購 $3,000）'] },
+    { ic:'lock', t:'帳號權限、資料安全', q:'店員會看到客人電話嗎？',
+      d:'老闆、店長、店員分開帳號，看到的東西不一樣。',
+      li:['店員看不到完整的客人手機號碼','每個人做了什麼都有操作紀錄','資料每天自動備份'] }
+  ];
+  const list = document.getElementById('flist');
+  list.innerHTML = F.map((f, i) => `<button type="button" class="fi" data-i="${i}"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[f.ic]}</svg></span><span><b>${f.t}${f.soon ? '<span class="soon">搶先登記</span>' : ''}</b><small>${f.q}</small></span><span class="go" aria-hidden="true">›</span></button>`).join('');
+  const dlg = document.getElementById('fdlg');
+  const open = (f) => {
+    document.getElementById('fdlg-t').textContent = f.t;
+    document.getElementById('fdlg-b').innerHTML = `<p>${f.d}</p><ul>${f.li.map(x => `<li>${x}</li>`).join('')}</ul>${f.img || ''}${f.soon ? '<p class="note" style="margin-top:14px">AI 自動回覆是加購，目前開放少數店家搶先使用。</p>' : ''}`;
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+    dlg.scrollTop = 0;
+  };
+  list.addEventListener('click', (e) => { const b = e.target.closest('.fi'); if (b) open(F[+b.dataset.i]); });
+  document.getElementById('fdlg-x').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+}
+</script>
+</body>
+</html>
