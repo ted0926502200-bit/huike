@@ -273,7 +273,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       </div>
       <div class="phone">
         <div class="screen">
-          <div class="bar"><span>23:43</span><span>5G ▮▮▮</span></div>
+          <div class="bar"><span>23:45</span><span>5G ▮▮▮</span></div>
           <div class="chead"><div class="av">花</div><div><b>花漾美甲美睫</b><small>通常馬上回覆</small></div></div>
           <div class="msgs">
             <span class="day">今天</span>
@@ -281,18 +281,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
             <div class="m s">您好～明天（週二）晚上還有這幾個時段，手部貓眼 $1,100、卸甲 $200 起，大約 2 小時：
               <div class="slots"><i>19:00</i><i class="on">20:30</i><i>21:00</i></div><time>23:42</time></div>
             <div class="m c">20:30 可以！<time>23:43</time></div>
-            <div class="ok">
-              <div class="h">已幫您預約</div>
-              <div class="r"><span>12/8（二）20:30</span><span>小雨老師</span></div>
-              <div class="r"><span>手部貓眼＋卸甲</span><span>定金 $500</span></div>
-            </div>
+            <div class="m s">好的～先幫您約 12/8（二）20:30 小雨老師，手部貓眼＋卸甲 🙌<br>定金 $500，匯款到 示範銀行 012-345678，轉好傳截圖給我，收到定金才算保留時段喔（同時段先付先登記）。<time>23:43</time></div>
+            <div class="m c">好，轉好了 [轉帳截圖]<time>23:45</time></div>
             <div class="typing" aria-hidden="true"><span></span><span></span><span></span></div>
           </div>
         </div>
       </div>
       <div class="side">
         <div class="row"><b>0 則漏掉</b><p>客訴、特殊狀況自動轉給真人，店員手機收到通知。</p></div>
-        <div class="row"><b>隔天早上</b><p>老師打開預約表，新客人已經排好、定金也對好了。</p></div>
+        <div class="row"><b>隔天早上</b><p>預約已經排進預約表，定金截圖就掛在那筆預約上，店員按一下確認，客人就收到預約完成通知。</p></div>
       </div>
     </div>
     <p class="cap">示意對話，店名和老師都是範例</p>
@@ -451,7 +448,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   const S = (t) => `<div class="m s">${t}</div>`, C = (t) => `<div class="m c">${t}</div>`;
   const shop = '花漾美甲美睫';
   const ILL = {
-    chat: chat(shop, C('請問卸甲多少錢？') + S('您好～本店卸甲 $200、他店卸甲 $300 起。要順便幫您約時間嗎？') + C('週六下午可以嗎') + S('週六（12/12）下午還有：<div class="slots"><i>13:00</i><i class="on">15:30</i><i>16:00</i></div>') + C('15:30') + '<div class="ok"><div class="h">已幫您預約</div><div class="r"><span>12/12（六）15:30</span><span>米拉老師</span></div></div>'),
+    chat: chat(shop, C('請問卸甲多少錢？') + S('您好～本店卸甲 $200、他店卸甲 $300 起。要順便幫您約時間嗎？') + C('週六下午可以嗎') + S('週六（12/12）下午還有：<div class="slots"><i>13:00</i><i class="on">15:30</i><i>16:00</i></div>') + C('15:30') + S('好的～先幫您約 12/12（六）15:30 米拉老師。定金 $500，轉好傳截圖給我，收到才算保留時段喔 🙏') + C('[轉帳截圖]') + S('收到截圖了，店員確認後會傳預約完成給您 💕')),
     bell: chat(shop, S('林小姐您好～提醒您明天 12/9（三）15:00 在一店有預約：手部 貓眼法式（小雨）。麻煩回覆「確認」讓我們知道您會到 🙏') + C('確認') + S('收到～明天見 💕')) + chat(shop, S('您候補的 12/10（四）19:00 剛好有空位了！要幫您約嗎？<div class="slots"><i class="on">幫我約</i><i>不用了</i></div>')),
     back: chat(shop, S('陳小姐您好～距離上次做指甲（10/28）已經 40 天囉，凝膠差不多該卸甲或換新款了 💅 需要幫您預約嗎？') + C('好啊，這週六可以嗎？') + S('週六還有 14:00、16:30，要約哪個時間呢？')) + `<div class="card"><div class="h">該聯絡的客人</div><div class="r"><span>常客好久沒來</span><b>12 位</b></div><div class="r"><span>只來過一次</span><b>8 位</b></div><div class="r"><span>儲值快用完</span><b>5 位</b></div><div class="bt">發優惠券給這些客人</div></div>`,
     gift: `<div class="card"><div class="h">${shop}・消費明細</div><div class="r"><span>手部 貓眼法式</span><b>$1,399</b></div><div class="r"><span>他店卸甲</span><b>$300</b></div><div class="r"><span>實付</span><b>$1,699</b></div><div class="r hi"><span>這次獲得紅利</span><b>+4 點</b></div><div class="r"><span>　消費 $1,699</span><b>+3</b></div><div class="r"><span>　線上預約</span><b>+1</b></div><div class="r"><span>目前點數</span><b>26 點</b></div><div class="r"><span>可折抵</span><b>20 點折 $200</b></div></div>`,
