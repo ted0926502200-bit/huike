@@ -394,7 +394,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
         <details><summary>要下載 App 嗎？</summary><p>不用。後台用瀏覽器開，手機、平板、電腦都可以；客人在 LINE 裡就能預約。</p></details>
         <details><summary>店員會看到客人的電話嗎？</summary><p>可以設定。店員帳號看不到完整手機號碼，老闆和店長才看得到，每個人做了什麼也有操作紀錄。</p></details>
         <details><summary>AI 會不會亂回客人？</summary><p>AI 只照你設定的價目和規定回答，不確定的、客訴的會轉給真人，並通知店員。你也可以隨時一鍵暫停。</p></details>
-        <details><summary>可以開發票、刷卡嗎？</summary><p>目前還不行，建議發票和刷卡先留在原本的系統，預約交給回客。</p></details>
+        <details><summary>可以開發票、刷卡嗎？</summary><p>可以客製串接電子發票和線上刷卡（例如綠界、藍新、ezPay），依店家需求另外報價。金流和發票帳號由店家自己申請，手續費由店家負擔。</p></details>
       </div>
     </div>
   </div>
@@ -511,6 +511,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   list.addEventListener('click', (e) => { const b = e.target.closest('.fi'); if (b) open(F[+b.dataset.i]); });
   document.getElementById('fdlg-x').addEventListener('click', () => dlg.close());
   dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+}
+
+{
+  // 免費試用申請表單（Google 表單）；空白時按鈕只捲到「開始只要三步」
+  const FORM_URL = '';
+  if (FORM_URL) for (const a of document.querySelectorAll('a[href="#trial"]')) { a.href = FORM_URL; a.target = '_blank'; a.rel = 'noopener'; }
 }
 </script>
 </body>
