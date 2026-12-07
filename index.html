@@ -380,7 +380,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     <div id="trial">
       <h2>開始只要三步</h2>
       <ol class="steps">
-        <li><b>加 LINE 告訴我們你的店</b><br><span style="color:var(--mute)">幾位老師、幾間店、現在用什麼系統。</span></li>
+        <li><b><a href="https://forms.gle/LvCtuDXMAqbcsGF69" target="_blank" rel="noopener" style="color:var(--rose)">填試用申請表</a></b><br><span style="color:var(--mute)">店名、幾位老師、幾間店、現在用什麼系統，1 分鐘填完，我們 1～2 個工作天內聯絡你。</span></li>
         <li><b>我們幫你把價目和老師設定好</b><br><span style="color:var(--mute)">舊系統的顧客和未來預約一起搬過來。</span></li>
         <li><b>免費用 30 天</b><br><span style="color:var(--mute)">不用綁信用卡，覺得好用再付費。</span></li>
       </ol>
@@ -515,7 +515,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 
 {
   // 免費試用申請表單（Google 表單）；空白時按鈕只捲到「開始只要三步」
-  const FORM_URL = '';
+  const FORM_URL = 'https://forms.gle/LvCtuDXMAqbcsGF69';
   if (FORM_URL) for (const a of document.querySelectorAll('a[href="#trial"]')) { a.href = FORM_URL; a.target = '_blank'; a.rel = 'noopener'; }
 }
 </script>
