@@ -226,6 +226,7 @@ dialog::backdrop{background:rgba(42,21,32,.55)}
 .plan ul{list-style:none;padding:0;margin:16px 0 20px;font-size:15.5px;flex:1}
 .plan li{padding:6px 0;border-top:1px solid var(--line)}
 .plan .btn{width:100%}
+#trial-slots:not([hidden]){display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
 .btn.wait{background:transparent;border:1.5px dashed var(--line);color:var(--mute);cursor:default;box-shadow:none;pointer-events:none}
 .plan.dim{background:var(--blush2)}
 .plan .early{margin:10px 0 0;padding:8px 12px;border-radius:12px;background:var(--blush);color:var(--rose);font-size:14.5px}
@@ -364,7 +365,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <section class="band" id="pricing" style="background:var(--blush2)">
   <div class="wrap">
     <h2>一人含 AI 客服 $790，只要預約表 $390 起</h2>
-    <div style="background:var(--rose);color:#fff;border-radius:16px;padding:14px 18px;margin:14px 0 18px;font-size:16px;line-height:1.6"><b style="font-size:18px">免費試用 14 天・分批開放</b><br>總共預約版 30 家、全功能 30 家，<b>分批開放</b>，這一批還剩幾家，申請頁上看得到即時名額；這批額滿可以先登記候補，有名額會通知你。<b>台中店家優先</b>（其他縣市也歡迎申請），審核通過後開通。目前只開放申請試用，還不能直接購買方案；試用不含 AI 客服，可以先用上面的「試玩 AI 客服」玩玩看。<br><a href="#trial" data-apply style="display:inline-block;margin-top:10px;background:#fff;color:#c8325f;font-weight:700;border-radius:99px;padding:8px 18px;text-decoration:none">申請免費試用 14 天 →</a><br><span style="font-size:14px;opacity:.9">下面的方案價格先給你參考，購買方案敬請期待。</span></div>
+    <div style="background:var(--rose);color:#fff;border-radius:16px;padding:14px 18px;margin:14px 0 18px;font-size:16px;line-height:1.6"><b style="font-size:18px">免費試用 14 天・分批開放</b><br>總共預約版 30 家、全功能 30 家，<b>分批開放</b>，這一批還剩幾家，申請頁上都有即時名額；這批額滿可以先登記候補，有名額會通知你。<b>台中店家優先</b>（其他縣市也歡迎申請），審核通過後開通。<span id="trial-slots" hidden style="flex-wrap:wrap;gap:8px;margin:10px 0 2px"></span>目前只開放申請試用，還不能直接購買方案；試用不含 AI 客服，可以先用上面的「試玩 AI 客服」玩玩看。<br><a href="#trial" data-apply style="display:inline-block;margin-top:10px;background:#fff;color:#c8325f;font-weight:700;border-radius:99px;padding:8px 18px;text-decoration:none">申請免費試用 14 天 →</a><br><span style="font-size:14px;opacity:.9">下面的方案價格先給你參考，購買方案敬請期待。</span></div>
     <div class="plans">
       <div class="plan main">
         <span class="k">一人工作室・前 30 家</span>
@@ -640,6 +641,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   // 還沒填：試玩按鈕捲到「開始只要三步」，申請按鈕用原本的 Google 表單
   const HUIKE_HOST = 'https://app.huikeapp.com';
   const FORM_URL = 'https://forms.gle/LvCtuDXMAqbcsGF69';
+  if (HUIKE_HOST) fetch(HUIKE_HOST + '/api/trial-slots').then((r) => r.ok ? r.json() : null).then((j) => {
+    const box = document.getElementById('trial-slots'); if (!box || !j) return;
+    const pill = (k, label) => { const o = j[k]; if (!o || !Number.isFinite(o.left)) return ''; const t = o.left > 0 ? `${label}：這一批還剩 <b>${o.left}</b> 家` : `${label}：這批額滿，可登記候補`; return `<span style="background:rgba(255,255,255,.95);color:#c8325f;border-radius:99px;padding:5px 12px;font-size:14.5px;font-weight:600">${t}</span>`; };
+    const h = pill('booking', '預約版') + pill('store', '全功能'); if (h) { box.innerHTML = h; box.hidden = false; }
+  }).catch(() => {});
   if (HUIKE_HOST) fetch(HUIKE_HOST + '/api/early').then((r) => r.json()).then((j) => { const el = document.getElementById('early-left'); if (el && Number.isFinite(j.left)) el.textContent = j.left; }).catch(() => {});
   for (const a of document.querySelectorAll('a[data-demo]')) if (HUIKE_HOST) { a.href = HUIKE_HOST + '/demo'; a.target = '_blank'; a.rel = 'noopener'; }
   for (const a of document.querySelectorAll('a[data-apply]')) { const u = HUIKE_HOST ? HUIKE_HOST + '/apply' : FORM_URL; if (u) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; } }
