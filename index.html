@@ -102,6 +102,20 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 @keyframes tp{0%,60%,100%{opacity:.3}30%{opacity:1}}
 @media(prefers-reduced-motion:reduce){.typing span{animation:none}html{scroll-behavior:auto}}
 .cap{color:#fff;opacity:.85;font-size:13px;text-align:center;padding:10px 0 16px}
+/* promo videos */
+.pv{position:relative;width:min(250px,64vw);aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#1b1116;box-shadow:0 14px 34px rgba(42,21,32,.22);flex:none}
+.pv.sm{width:min(210px,58vw)}
+.pv video{width:100%;height:100%;object-fit:cover;display:block}
+.pv .snd{position:absolute;right:10px;bottom:10px;border:0;border-radius:99px;background:rgba(0,0,0,.6);color:#fff;font:700 13px/1 "Noto Sans TC",sans-serif;padding:9px 13px;cursor:pointer}
+.pv .snd:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.pvrow{display:flex;gap:28px;align-items:center;margin-top:28px}
+.pvrow .t{flex:1}
+.pvrow .t h3{margin-bottom:8px}
+.pvrow .t p{color:var(--mute)}
+.hero .side2{display:flex;flex-direction:column;align-items:flex-start}
+.hero .side2 .pv{margin-bottom:22px}
+@media(max-width:900px){.hero .side2 .pv{order:3;margin:26px 0 0;align-self:center}}
+@media(max-width:600px){.pvrow{flex-direction:column;align-items:stretch}.pvrow .pv{align-self:center}}
 /* pains */
 .pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:36px}
 .pain{background:var(--card);padding:24px 24px 26px}
@@ -288,7 +302,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       <h1>老師專心做客人，<br>LINE 交給回客</h1>
       <p class="lead">客人問價錢、問空檔、問地址，這些簡單又冗長的訊息，回客 24 小時幫你秒回，直接約好時間、收好定金。一則都不漏，也不用放下手上的客人。</p>
     </div>
-    <div>
+    <div class="side2">
+      <div class="pv"><video src="video/promo-A.mp4" poster="video/poster-A.jpg" muted autoplay loop playsinline preload="auto" aria-label="回客宣傳影片：一人工作室"></video><button type="button" class="snd" aria-label="開聲音">🔇 開聲音</button></div>
       <div class="cta">
         <a class="btn p" href="#trial" data-demo>馬上試試 AI 客服</a>
         <a class="btn g" href="#trial" data-apply>申請免費試用 14 天</a>
@@ -333,6 +348,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   <div class="wrap">
     <h2>回客能幫你做什麼</h2>
     <p class="lead" style="color:var(--mute);margin-top:10px;max-width:40em">台中一間實體店每天在用、一路改出來的系統，美甲、美睫、美髮、做臉等預約制店家都適用。點一項看詳細說明和畫面。</p>
+    <div class="pvrow">
+      <div class="pv"><video src="video/promo-B.mp4" poster="video/poster-B.jpg" muted loop playsinline preload="none" aria-label="回客宣傳影片：老闆管店"></video><button type="button" class="snd" aria-label="開聲音">🔇 開聲音</button></div>
+      <div class="t"><h3>有請老師的店，看這支</h3><p>客人直接指定老師、每位老師做了多少和指定客自動分開算、月底薪資單一鍵算好，店員看不到客人完整電話，誰做了什麼都有紀錄。這些都在「全功能」裡。</p></div>
+    </div>
+    <div style="margin-top:28px"></div>
     <div class="flist" id="flist"></div>
     <p class="note" style="margin-top:14px">畫面為示範資料，客人姓名都是範例。</p>
   </div>
@@ -453,7 +473,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
         <li><b>審核通過後開通</b><br><span style="color:var(--mute)">我們看過申請，通過後會通知你、幫你開通，接上你自己的 LINE 官方帳號就能開始用（試用不含 AI 客服）。</span></li>
         <li><b>用 14 天，想繼續用再聯絡我們</b><br><span style="color:var(--mute)">試用到期前，想繼續用就跟我們聯絡，開放購買時試用店家優先，資料都會帶過去；不想用就不用理它，不會收任何費用。</span></li>
       </ol>
-      <p style="margin-top:14px">想先看看 AI 客服？<a href="#trial" data-demo style="color:var(--rose);font-weight:700">先試玩 AI 客服</a>：上傳你的價目表照片，扮成客人問問看，AI 會用你的項目和價錢回答、排時間、算定金。適合美甲、美睫、美髮、美容、按摩等預約制店家。</p>
+      <div class="pvrow" style="margin-top:22px">
+        <div class="pv sm"><video src="video/promo-C.mp4" poster="video/poster-C.jpg" muted loop playsinline preload="none" aria-label="回客宣傳影片：試玩 AI 客服"></video><button type="button" class="snd" aria-label="開聲音">🔇 開聲音</button></div>
+        <div class="t"><p>想先看看 AI 客服？<a href="#trial" data-demo style="color:var(--rose);font-weight:700">先試玩 AI 客服</a>：上傳你的價目表照片，扮成客人問問看，AI 會用你的項目和價錢回答、排時間、算定金。適合美甲、美睫、美髮、美容、按摩等預約制店家。</p></div>
+      </div>
       <p style="margin-top:18px;background:var(--blush);border-radius:16px;padding:16px 18px"><b>不是美業也想用？</b>水電、教室、各種預約服務都可以聊聊，留下聯絡方式，我們可以幫你客製化。</p>
     </div>
     <div id="faq">
@@ -650,6 +673,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   for (const a of document.querySelectorAll('a[data-demo]')) if (HUIKE_HOST) { a.href = HUIKE_HOST + '/demo'; a.target = '_blank'; a.rel = 'noopener'; }
   for (const a of document.querySelectorAll('a[data-apply]')) { const u = HUIKE_HOST ? HUIKE_HOST + '/apply' : FORM_URL; if (u) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; } }
 }
+</script>
+<script>
+(()=>{const vs=[...document.querySelectorAll('.pv video')];const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+vs.forEach(v=>{v.muted=true;const b=v.parentNode.querySelector('.snd');
+ b.addEventListener('click',()=>{v.muted=!v.muted;if(!v.muted){vs.forEach(o=>{if(o!==v){o.muted=true;o.parentNode.querySelector('.snd').textContent='🔇 開聲音'}});v.play().catch(()=>{})}b.textContent=v.muted?'🔇 開聲音':'🔊 聲音開著';b.setAttribute('aria-label',v.muted?'開聲音':'關聲音')});
+ if(rm){v.removeAttribute('autoplay');v.pause();v.controls=true;b.hidden=true}});
+if(rm||!('IntersectionObserver' in window))return;
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.2});
+vs.forEach(v=>io.observe(v));})();
 </script>
 </body>
 </html>
