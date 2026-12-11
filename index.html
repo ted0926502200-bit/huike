@@ -118,6 +118,11 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .pvmore a{color:var(--rose);font-weight:700;text-decoration:none}
 @media(max-width:900px){.hero .side2 .pvbox{order:3;margin:26px 0 0;align-self:center}}
 @media(max-width:600px){.pvrow{flex-direction:column;align-items:stretch}.pvrow .pv{align-self:center}}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.vg .pv{width:100%;max-width:260px}
+.vg h3{margin:14px 0 4px}
+.vg p{color:var(--mute);font-size:15px}
+@media(max-width:760px){.vgrid{grid-template-columns:minmax(0,1fr)}.vg{display:flex;flex-direction:column;align-items:center;text-align:center}.vg .pv{width:min(250px,64vw)}}
 /* pains */
 .pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:36px}
 .pain{background:var(--card);padding:24px 24px 26px}
@@ -305,7 +310,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       <p class="lead">客人問價錢、問空檔、問地址，這些簡單又冗長的訊息，回客 24 小時幫你秒回，直接約好時間、收好定金。一則都不漏，也不用放下手上的客人。</p>
     </div>
     <div class="side2">
-      <div class="pvbox" id="videos"><div class="pv"><video src="video/promo-A.mp4" poster="video/poster-A.jpg" muted autoplay loop playsinline preload="auto" aria-label="回客宣傳影片：一人工作室"></video><button type="button" class="snd" aria-label="開聲音">🔇 開聲音</button></div><p class="pvmore">還有：<a href="#video-b">▶ 老闆管店</a><a href="#video-c">▶ 試玩 AI 客服</a></p></div>
+      <div class="pvbox" id="videos"><div class="pv"><video src="video/promo-F.mp4?v=1212" poster="video/poster-F.jpg?v=1212" muted autoplay loop playsinline preload="auto" aria-label="回客 15 秒短片"></video><button type="button" class="snd" aria-label="開聲音">🔇 開聲音</button></div><p class="pvmore">更多影片：<a href="#video-d">▶ 客人放鳥</a><a href="#video-e">▶ 不是只有美甲</a><a href="#video-a">▶ 一人工作室</a><a href="#video-b">▶ 老闆管店</a><a href="#video-c">▶ 試玩 AI 客服</a></p></div>
       <div class="cta">
         <a class="btn p" href="#trial" data-demo>馬上試試 AI 客服</a>
         <a class="btn g" href="#trial" data-apply>申請免費試用 14 天</a>
@@ -363,6 +368,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   <div class="dhead"><h3 id="fdlg-t"></h3><button type="button" id="fdlg-x" aria-label="關閉">✕</button></div>
   <div id="fdlg-b"></div>
 </dialog>
+
+<section class="band" id="more-videos">
+  <div class="wrap">
+    <h2>多看幾支影片</h2>
+    <div class="vgrid"><div class="vg" id="video-d"><div class="pv"><video src="video/promo-D.mp4?v=1212" poster="video/poster-D.jpg?v=1212" muted loop playsinline preload="none" aria-label="回客宣傳影片：客人放鳥"></video><button type="button" class="snd" aria-label="開聲音">🔇 開聲音</button></div><h3>客人放鳥篇</h3><p>收定金、前一天提醒、有人取消候補馬上補上。</p></div><div class="vg" id="video-e"><div class="pv"><video src="video/promo-E.mp4?v=1212" poster="video/poster-E.jpg?v=1212" muted loop playsinline preload="none" aria-label="回客宣傳影片：不是只有美甲"></video><button type="button" class="snd" aria-label="開聲音">🔇 開聲音</button></div><h3>不是只有美甲</h3><p>美睫、美髮、做臉、按摩，預約制的店都適用。</p></div><div class="vg" id="video-a"><div class="pv"><video src="video/promo-A.mp4?v=1212" poster="video/poster-A.jpg?v=1212" muted loop playsinline preload="none" aria-label="回客宣傳影片：一人工作室"></video><button type="button" class="snd" aria-label="開聲音">🔇 開聲音</button></div><h3>一人工作室</h3><p>一個人開店，也像有個櫃檯幫你。</p></div></div>
+  </div>
+</section>
 
 <section class="band pay">
   <div class="wrap grid">
