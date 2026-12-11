@@ -150,6 +150,10 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .fi small{display:block;color:var(--mute);font-size:14px;line-height:1.4}
 .fi .go{color:var(--rose);font-size:22px}
 .fi .soon{margin-left:8px;font-size:13px;vertical-align:2px;padding:3px 12px}
+.fg{grid-column:1/-1;margin:16px 2px 0;font-size:15px;font-weight:700;color:var(--rose);letter-spacing:.06em}
+.fg:first-child{margin-top:0}
+.fg small{font-weight:400;color:var(--mute);letter-spacing:0;margin-left:8px}
+.nw{display:inline-block;margin-left:8px;font-size:12px;font-weight:700;color:light-dark(#1f7a50,#7fd8a8);background:light-dark(#e3f5ea,#163a28);border-radius:99px;padding:2px 9px;vertical-align:2px}
 @media(max-width:700px){.flist{grid-template-columns:minmax(0,1fr)}}
 dialog{border:0;border-radius:22px;padding:0;width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 32px);background:var(--bg);color:var(--ink);box-shadow:0 30px 80px -20px rgba(40,10,20,.5)}
 dialog::backdrop{background:rgba(42,21,32,.55)}
@@ -195,9 +199,25 @@ dialog::backdrop{background:rgba(42,21,32,.55)}
 .ph{display:flex;flex-direction:column;gap:6px;width:220px;background:#fff;color:#1d1d1f;border-radius:14px;padding:14px;border:1px solid #ecd9e0;font-size:14px}
 .ph small{color:#76606b}
 .ph b{font-size:18px;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.lc{width:270px;max-width:100%;background:#fff;color:#4a3a35;border-radius:18px;overflow:hidden;border:1px solid #ecd9e0;font-size:13px;line-height:1.5;flex:none}
+.lc .top{background:linear-gradient(135deg,#d98aa0,#b8607a);color:#fff;padding:16px}
+.lc .top small{display:block;opacity:.9}
+.lc .top b{font-size:28px;font-weight:800}
+.lc .in{padding:12px 16px}
+.lc .rw{display:flex;justify-content:space-between;padding:4px 0;color:#8f7f79}
+.lc .rw b{color:#4a3a35}
+.lc .pl{margin:6px 16px 16px;background:#fbeef1;color:#b8607a;border-radius:99px;text-align:center;padding:8px;font-weight:700}
+.car{display:flex;gap:10px;overflow-x:auto;width:100%;max-width:560px;padding-bottom:4px}
+.car .lc{width:230px}
+.vid{aspect-ratio:16/10;background:linear-gradient(135deg,#e9c9d2,#c98a9c 60%,#8f5a6b);display:grid;place-items:center;color:#fff;font-size:34px}
+.lc .tg{display:inline-block;background:#fbeef1;color:#b8607a;border-radius:99px;padding:2px 9px;font-size:11px;margin:6px 4px 0 0}
+.lc .bts{display:flex;gap:8px;padding:4px 16px 16px}
+.lc .bts span{flex:1;text-align:center;border-radius:99px;padding:9px;font-weight:700}
+.meter{height:12px;border-radius:99px;background:#f1e4e9;overflow:hidden;margin:6px 0}
+.meter i{display:block;height:100%;background:#c8325f;border-radius:99px}
 .illnote{width:100%;text-align:center;font-size:13px;color:var(--mute);margin-top:-4px}
 /* pricing */
-.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px;align-items:stretch}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px;align-items:stretch}
 .plan{border:1.5px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column;background:var(--card)}
 .plan.main{border:2.5px solid var(--rose);box-shadow:0 20px 40px -28px rgba(200,50,95,.6)}
 .plan .k{font-size:15px;color:var(--mute);font-weight:700}
@@ -206,10 +226,22 @@ dialog::backdrop{background:rgba(42,21,32,.55)}
 .plan ul{list-style:none;padding:0;margin:16px 0 20px;font-size:15.5px;flex:1}
 .plan li{padding:6px 0;border-top:1px solid var(--line)}
 .plan .btn{width:100%}
+.btn.wait{background:transparent;border:1.5px dashed var(--line);color:var(--mute);cursor:default;box-shadow:none;pointer-events:none}
 .plan.dim{background:var(--blush2)}
+.plan .early{margin:10px 0 0;padding:8px 12px;border-radius:12px;background:var(--blush);color:var(--rose);font-size:14.5px}
+.plan .tiers{display:grid;gap:8px;margin:10px 0 8px}
+.plan .tiers div{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:baseline;padding:8px 12px;border:1px solid var(--line);border-radius:12px}
+.plan .tiers span{color:var(--mute);font-size:14px}
+.plan .tiers em{font-style:normal;font-family:"Noto Serif TC",serif;font-weight:900;font-size:20px;color:var(--ink)}
+
 .terms{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .terms span{background:var(--blush);border-radius:99px;padding:6px 14px;font-size:15px;font-weight:500}
-@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.plans{grid-template-columns:minmax(0,1fr)}}
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:22px}
+.vs div{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px 18px}
+.vs b{display:block;font-size:16.5px;margin-bottom:4px}
+.vs p{margin:0;font-size:14.5px;color:var(--mute);line-height:1.6}
+.plan li.hl{color:var(--rose);font-weight:700}
 /* move + faq */
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
 details{border-top:1px solid var(--line);padding:14px 0}
@@ -245,22 +277,22 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       <a href="#pricing">價格</a>
       <a href="#faq">常見問題</a>
     </div>
-    <a class="btn p" href="#trial">免費試用 30 天</a>
+    <a class="btn p" href="#trial" data-apply>申請免費試用 14 天</a>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap top">
     <div>
-      <h1>老師專心做指甲，<br>LINE 交給回客</h1>
+      <h1>老師專心做客人，<br>LINE 交給回客</h1>
       <p class="lead">客人問價錢、問空檔、問地址，這些簡單又冗長的訊息，回客 24 小時幫你秒回，直接約好時間、收好定金。一則都不漏，也不用放下手上的客人。</p>
     </div>
     <div>
       <div class="cta">
-        <a class="btn p" href="#trial">免費試用 30 天</a>
-        <a class="btn g" href="#contact">加 LINE 聊聊</a>
+        <a class="btn p" href="#trial" data-demo>馬上試試 AI 客服</a>
+        <a class="btn g" href="#trial" data-apply>申請免費試用 14 天</a>
       </div>
-      <div class="facts"><span>不按老師人數收費</span><span>開通費 0 元</span><span>月繳不綁約</span></div>
+      <div class="facts"><span>上傳價目表就能試</span><span>免費試用 14 天</span><span>限量 60 家・台中優先</span></div>
     </div>
   </div>
 
@@ -299,7 +331,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <section class="band" id="features">
   <div class="wrap">
     <h2>回客能幫你做什麼</h2>
-    <p class="lead" style="color:var(--mute);margin-top:10px;max-width:40em">一間台中美甲美睫店每天在用、一路改出來的系統。點一項看詳細說明和畫面。</p>
+    <p class="lead" style="color:var(--mute);margin-top:10px;max-width:40em">台中一間實體店每天在用、一路改出來的系統，美甲、美睫、美髮、做臉等預約制店家都適用。點一項看詳細說明和畫面。</p>
     <div class="flist" id="flist"></div>
     <p class="note" style="margin-top:14px">畫面為示範資料，客人姓名都是範例。</p>
   </div>
@@ -313,14 +345,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   <div class="wrap grid">
     <div>
       <h2>多接一單就回本</h2>
-      <div class="big" style="margin-top:18px">$990<span style="font-size:.32em;color:var(--mute);font-family:'Noto Sans TC',sans-serif;font-weight:500"> ／月</span></div>
-      <p>一個美甲客人平均一單一千多元，每個月只要因為「有人馬上回」多接到一個客人，月費就賺回來了。<br>可是半夜、下班、老師在忙的時候傳來的訊息，一個月真的只有一則嗎？</p>
+      <p style="margin:14px 0 0;font-weight:700">一人工作室含 AI 客服</p>
+      <div class="big" style="margin-top:2px">$790<span style="font-size:.32em;color:var(--mute);font-family:'Noto Sans TC',sans-serif;font-weight:500"> ／月（年繳）</span></div>
+      <p style="margin:0 0 6px;color:var(--mute);font-size:14px">前 30 家限定，只要持續續約都是 $790（一般價 $980）</p>
+      <p>一位客人平均一單一千多元，每個月只要因為「有人馬上回」多接到一個客人，月費就賺回來了。<br>可是半夜、下班、老師在忙的時候傳來的訊息，一個月真的只有一則嗎？</p>
+      <p style="color:var(--mute);font-size:14px">只要預約表 $390 起、全功能 $590 起，多位老師另計。</p>
     </div>
-    <div class="bars" role="img" aria-label="每個月多接幾單，跟月費 990 元相比">
-      <div class="r"><span class="l">月費</span><div class="t"><div class="f fee" id="b0"></div></div><span class="v">$990</span></div>
+    <div class="bars" role="img" aria-label="每個月多接幾單，跟月費 790 元相比">
+      <div class="r"><span class="l">月費</span><div class="t"><div class="f fee" id="b0"></div></div><span class="v">$790</span></div>
       <div class="sep"></div>
       <div id="rows"></div>
-      <p class="note" style="margin-top:10px">以一單 $1,300 估算（例如手部貓眼加卸甲），每間店的客單價不同。</p>
+      <p class="note" style="margin-top:10px">以一單 $1,300 估算（例如美甲、美睫、做臉一次的價錢），每間店的客單價不同。</p>
     </div>
   </div>
 </section>
@@ -328,50 +363,83 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 
 <section class="band" id="pricing" style="background:var(--blush2)">
   <div class="wrap">
-    <h2>一間店一個價，老師再多也不加錢</h2>
+    <h2>一人含 AI 客服 $790，只要預約表 $390 起</h2>
+    <div style="background:var(--rose);color:#fff;border-radius:16px;padding:14px 18px;margin:14px 0 18px;font-size:16px;line-height:1.6"><b style="font-size:18px">限量免費試用 14 天</b><br>預約版 30 家、全功能 30 家，額滿為止，<b>台中店家優先</b>（其他縣市也歡迎申請），審核通過後開通。目前只開放申請試用，還不能直接購買方案；試用不含 AI 客服，可以先用上面的「試玩 AI 客服」玩玩看。<br><a href="#trial" data-apply style="display:inline-block;margin-top:10px;background:#fff;color:#c8325f;font-weight:700;border-radius:99px;padding:8px 18px;text-decoration:none">申請免費試用 14 天 →</a><br><span style="font-size:14px;opacity:.9">下面的方案價格先給你參考，購買方案敬請期待。</span></div>
     <div class="plans">
       <div class="plan main">
-        <span class="k">預約版・現在開放</span>
-        <div class="price">$990 <small>／月</small></div>
-        <span class="note">年繳 $9,900（等於送 2 個月）</span>
+        <span class="k">一人工作室・前 30 家</span>
+        <div class="price">$790 <small>／月・年繳</small></div>
+        <span class="note">只要持續續約都是 $790（一般價 $980）<br>一人系統＋AI 輕量 250 則／月<br>一年 $9,480</span>
+        <div class="early">限前 30 家・開放購買後照付款順序</div>
+        <details class="eterms" style="margin:8px 0 4px;font-size:13px;color:var(--mute)"><summary style="color:var(--rose);cursor:pointer">完整優惠條款</summary><ol style="padding-left:20px;margin:6px 0;line-height:1.6"><li><b style="color:var(--ink)">優惠內容</b>：一人工作室「全功能＋AI 客服輕量」每月 $790（一般價 $980），只要持續續約，都用這個價格。</li><li><b style="color:var(--ink)">名額</b>：限前 30 家，依付款完成的順序，額滿就截止。</li><li><b style="color:var(--ink)">限申請店家本人使用</b>：優惠只給申請時登記的店家和負責人，不得轉讓、出售、借給其他店家，也不能換人經營後繼續使用。</li><li><b style="color:var(--ink)">續約</b>：每期到期前續約，就繼續享有優惠。到期後超過 30 天沒有續約，優惠資格就取消，之後照一般價格。</li><li><b style="color:var(--ink)">升級方案</b>：增加老師人數或改用 AI 中量、高量，照當時的一般價格每月折抵 $190。改回一人＋AI 輕量時，恢復每月 $790。</li><li><b style="color:var(--ink)">限用一次</b>：同一位負責人或同一個統一編號只能用一次。</li><li><b style="color:var(--ink)">其他</b>：回客保留調整和解釋這個優惠的權利，如果有變動，會在 14 天前通知。</li></ol></details>
         <ul>
-          <li>後台預約表、老師班表</li>
-          <li>LINE 線上預約頁</li>
-          <li>定金、前一天提醒、候補</li>
-          <li>自動提醒客人回訪</li>
-          <li>顧客資料、預約紀錄</li>
-          <li>從舊系統搬家匯入</li>
+          <li>LINE 24 小時 AI 自動回覆、約好時間</li>
+          <li>線上預約頁、定金、提醒、候補</li>
+          <li>熟客先約、客人篩選、定金逾時自動放名額</li>
+          <li>作品集、拍價目表自動建項目</li>
+          <li>結帳、儲值、會員錢包、點數優惠券</li>
+          <li>業績報表、流水帳</li>
         </ul>
-        <a class="btn p" href="#trial">免費試用 30 天</a>
+        <span class="btn wait" aria-disabled="true">購買方案・敬請期待</span>
       </div>
       <div class="plan">
-        <span class="k">AI 自動回覆・加購</span>
-        <div class="price">＋$990 <small>／月</small></div>
-        <span class="note">含每月 1,000 則 AI 回覆，超過每 1,000 則 ＋$600</span>
+        <span class="k">一人工作室・預約版</span>
+        <div class="price">$390 <small>／月・年繳</small></div>
+        <span class="note">一年 $4,680，沒有 AI 客服<br>客人自己約、收定金、會提醒，結帳也有</span>
+        <ul>
+          <li>客人從 LINE 點進來自己選時間，不會撞時段</li>
+          <li>收定金、看轉帳截圖，逾時沒付自動放掉名額</li>
+          <li>前一天自動 LINE 提醒，客人按「確認會到」</li>
+          <li>客人資料、黑名單、熟客先約</li>
+          <li>可預約日期圖一鍵產生</li>
+          <li class="hl">簡單結帳：選項目、改價、扣定金<br>現金／轉帳／LINE Pay／街口</li>
+          <li class="hl">每月收入、每位客人來幾次花多少</li>
+        </ul>
+        <span class="btn wait" aria-disabled="true">購買方案・敬請期待</span>
+      </div>
+      <div class="plan">
+        <span class="k">系統（全部功能）</span>
+        <div class="price">$590 <small>／月・年繳</small></div>
+        <span class="note">含 1 位老師，一年 $7,080<br>每多 1 位老師 ＋$350／月（一年 ＋$4,200）<br></span>
+        <ul>
+          <li>預約表、老師班表、LINE 線上預約頁</li>
+          <li>定金、提醒、候補、熟客先約、客人篩選</li>
+          <li>作品集、拍價目表自動建項目</li>
+          <li>結帳、儲值、課程卡、會員錢包</li>
+          <li>點數、優惠券、刮刮樂</li>
+          <li>業績報表、薪資單、流水帳、庫存</li>
+          <li>從舊系統搬家匯入</li>
+        </ul>
+        <span class="btn wait" aria-disabled="true">購買方案・敬請期待</span>
+      </div>
+      <div class="plan">
+        <span class="k">全功能＋AI 客服（年繳）</span>
+        <div class="tiers">
+          <div><b>輕量</b><span>250 則／月<br><small>系統 $590＋AI $390</small></span><em>$980</em></div>
+          <div><b>中量</b><span>900 則／月<br><small>系統 $590＋AI $1,290</small></span><em>$1,880</em></div>
+          <div><b>高量</b><span>1,800 則／月<br><small>系統 $590＋AI $2,490</small></span><em>$3,080</em></div>
+        </div>
+        <span class="note">以上是 1 位老師的每月總價，每多 1 位老師 ＋$350。<br>則數每個月重新給。年中要升級，補剩下月份的差價就好（降級等續約）。<br>不夠用隨時買加值包：每則 $2，50 則起自己選（例如 150 則 $300），用完為止不過期；不會自動超收。也可以只買加值包、不買 AI 方案。</span>
         <ul>
           <li>LINE 24 小時自動回覆</li>
           <li>聊天裡直接查空檔、約好</li>
           <li>收定金截圖、改期、加項目</li>
+          <li>客人傳款式圖，對作品集報價</li>
           <li>特殊狀況轉真人</li>
         </ul>
-        <a class="btn g" href="#contact">搶先登記</a>
-      </div>
-      <div class="plan dim">
-        <span class="k">店務版・即將推出</span>
-        <div class="price">$1,990 <small>／月</small></div>
-        <span class="note">預約版的全部，再加上：</span>
-        <ul>
-          <li>結帳、儲值、課程卡</li>
-          <li>紅利點數、優惠券、刮刮樂</li>
-          <li>業績分析、薪資單</li>
-          <li>櫃檯流水帳、月利潤表</li>
-          <li>打卡出勤</li>
-        </ul>
-        <a class="btn g" href="#contact">有興趣先問問</a>
+        <span class="btn wait" aria-disabled="true">購買方案・敬請期待</span>
       </div>
     </div>
-    <div class="terms"><span>開通費 0 元</span><span>不按老師人數</span><span>月繳不綁約</span><span>多一間分店 ＋$600／月</span><span>代設定服務 $3,000（選購）</span></div>
-    <p class="note" style="margin-top:14px">價格為暫定，以正式報價為準。</p>
+    <h3 style="margin:34px 0 0;font-size:22px">預約版跟免費行事曆 App 差在哪？</h3>
+    <p style="margin:6px 0 0;color:var(--mute)">行事曆是給你自己看的；預約版是讓客人自己約、自己付定金、自己確認會到。</p>
+    <div class="vs">
+      <div><b>📅 客人自己線上預約</b><p>客人從 LINE 點進來選時間，不用一來一回聊，也不會撞時段。</p></div>
+      <div><b>💳 收定金</b><p>客人上傳轉帳截圖，逾時沒付自動放掉名額，不怕被佔位。</p></div>
+      <div><b>🔔 自動提醒，少放鳥</b><p>前一天自動用 LINE 提醒，客人按「確認會到」，你一眼就知道。</p></div>
+      <div><b>👤 客人資料</b><p>做過什麼、有沒有放鳥過都記著，還能設黑名單和熟客先約。</p></div>
+      <div><b>🧾 簡單結帳＋每月收入</b><p>結帳自動扣定金，每天、每月收多少一目了然，客人花多少也記著。</p></div>
+    </div>
+    <div class="terms"><span>開通費 0 元（要我們幫忙設定：代設定服務一次 $3,000，選購）</span><span>標價都是年繳換算每月</span><span>目前只開放免費試用，還不能直接購買</span><span>年中停用不退費，可以用到到期</span></div>
   </div>
 </section>
 
@@ -380,17 +448,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     <div id="trial">
       <h2>開始只要三步</h2>
       <ol class="steps">
-        <li><b><a href="https://forms.gle/LvCtuDXMAqbcsGF69" target="_blank" rel="noopener" style="color:var(--rose)">填試用申請表</a></b><br><span style="color:var(--mute)">店名、幾位老師、幾間店、現在用什麼系統，1 分鐘填完，我們 1～2 個工作天內聯絡你。</span></li>
-        <li><b>我們幫你把價目和老師設定好</b><br><span style="color:var(--mute)">舊系統的顧客和未來預約一起搬過來。</span></li>
-        <li><b>免費用 30 天</b><br><span style="color:var(--mute)">不用綁信用卡，覺得好用再付費。</span></li>
+        <li><b><a href="#trial" data-apply style="color:var(--rose)">申請免費試用 14 天</a></b><br><span style="color:var(--mute)">選要試預約版還是全功能，填好店家資料送出。預約版、全功能各限 30 家，台中店家優先。</span></li>
+        <li><b>審核通過後開通</b><br><span style="color:var(--mute)">我們看過申請，通過後會通知你、幫你開通，接上你自己的 LINE 官方帳號就能開始用（試用不含 AI 客服）。</span></li>
+        <li><b>用 14 天，想繼續用再聯絡我們</b><br><span style="color:var(--mute)">試用到期前，想繼續用就跟我們聯絡，資料都會帶過去；不想用就不用理它，不會收任何費用。</span></li>
       </ol>
-      <p style="margin-top:18px;background:var(--blush);border-radius:16px;padding:16px 18px"><b>創始店家募集中：</b>前 3 家前 3 個月免費，之後永久 7 折，換你每週給我們一點使用回饋。</p>
+      <p style="margin-top:14px">想先看看 AI 客服？<a href="#trial" data-demo style="color:var(--rose);font-weight:700">先試玩 AI 客服</a>：上傳你的價目表照片，扮成客人問問看，AI 會用你的項目和價錢回答、排時間、算定金。適合美甲、美睫、美髮、美容、按摩等預約制店家。</p>
+      <p style="margin-top:18px;background:var(--blush);border-radius:16px;padding:16px 18px"><b>不是美業也想用？</b>水電、教室、各種預約服務都可以聊聊，留下聯絡方式，我們可以幫你客製化。</p>
     </div>
     <div id="faq">
       <h2>常見問題</h2>
       <div style="margin-top:20px">
         <details open><summary>要換掉我現在的 LINE 官方帳號嗎？</summary><p>不用。接在你現在的官方帳號上，客人加的好友、聊天紀錄都還在。</p></details>
-        <details><summary>老師很多，價錢會變貴嗎？</summary><p>不會。一間店一個月費，5 位老師、10 位老師都一樣。</p></details>
+        <details><summary>老師很多，價錢會變貴嗎？</summary><p>照老師人數算：含 1 位老師年繳每月 $590，每多 1 位 ＋$350；加 AI 客服另外照則數加。一人工作室只要預約表 $390（含線上預約、定金、提醒、簡單結帳和每月收入）；含 AI 客服前 30 家一直續約都是 $790（一般價 $980）。</p></details>
+        <details><summary>我用免費行事曆記預約就好，預約版差在哪？</summary><p>行事曆只有你自己看得到。預約版讓客人從 LINE 自己選時間、付定金，前一天自動提醒，客人按「確認會到」；來了直接結帳扣定金，每個月收多少、每位客人花多少都幫你記好。</p></details>
         <details><summary>要下載 App 嗎？</summary><p>不用。後台用瀏覽器開，手機、平板、電腦都可以；客人在 LINE 裡就能預約。</p></details>
         <details><summary>店員會看到客人的電話嗎？</summary><p>可以設定。店員帳號看不到完整手機號碼，老闆和店長才看得到，每個人做了什麼也有操作紀錄。</p></details>
         <details><summary>AI 會不會亂回客人？</summary><p>AI 只照你設定的價目和規定回答，不確定的、客訴的會轉給真人，並通知店員。你也可以隨時一鍵暫停。</p></details>
@@ -408,20 +478,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:12px">
       <a class="btn p" href="#contact">加 LINE 聊聊</a>
-      <a class="btn g" href="#trial">免費試用 30 天</a>
+      <a class="btn g" href="#trial" data-apply>申請免費試用 14 天</a>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <span>© 2026 回客　美甲美睫預約與 LINE 自動回覆</span>
+    <span>© 2026 回客　美業與預約制店家的預約系統＋LINE 自動回覆</span>
   </div>
 </footer>
 
 <script>
 {
-  const per = 1300, fee = 990, max = 10 * per;
+  const per = 1300, fee = 790, max = 10 * per;
   const rows = [1, 3, 5, 10];
   document.getElementById('b0').style.width = (fee / max * 100) + '%';
   document.getElementById('rows').innerHTML = rows.map(n =>
@@ -442,6 +512,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     ticket:'<path d="M3.5 7.5h17v3a2 2 0 0 0 0 3v3h-17v-3a2 2 0 0 0 0-3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 8v9" stroke="currentColor" stroke-width="2" stroke-dasharray="2 2"/>',
     star:'<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
     back:'<path d="M5 12a7 7 0 1 0 2.1-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 4v4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
+    tag:'<path d="M3.5 12.5V4.5h8l9 9-8 8Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="8" cy="9" r="1.6" fill="currentColor"/>',
+    pack:'<rect x="3.5" y="8" width="17" height="12.5" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 8V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V8M3.5 13h17" fill="none" stroke="currentColor" stroke-width="2"/>',
+    chart:'<path d="M4 20V4M4 20h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8 16v-4M12 16V8M16 16v-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>',
+    target:'<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/>',
+    safe:'<rect x="3.5" y="4.5" width="17" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 9.5h17M7.5 14.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+    jar:'<path d="M8 3.5h8M9 3.5v3L6 10v9a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 18 19v-9l-3-3.5v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M6 13.5h12" stroke="currentColor" stroke-width="2"/>',
+    wallet:'<path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H18v3" fill="none" stroke="currentColor" stroke-width="2"/><rect x="4" y="8" width="16.5" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="14" r="1.4" fill="currentColor"/>',
+    video:'<rect x="3.5" y="6" width="12.5" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 10.5l4.5-2.5v8L16 13.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+    msg:'<path d="M4 5.5h16v10H9l-5 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 9.5h8M8 12.5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
     lock:'<rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2"/>'
   };
   const chat = (name, msgs) => `<div class="mini"><div class="screen"><div class="chead"><div class="av">花</div><div><b>${name}</b><small>LINE 官方帳號</small></div></div><div class="msgs">${msgs}</div></div></div>`;
@@ -456,55 +535,98 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     coin: `<div class="card"><div class="h">12/9（三）15:00 周小姐</div><div class="r"><span>手部 鏡面凝膠</span><b>小雨</b></div><div class="r"><span>定金</span><b>$500 待確認</b></div><div style="display:flex;gap:12px;padding:12px 14px;align-items:center"><div class="shotx">轉帳截圖<b>轉帳成功</b>$500<br>末五碼 12345</div><span style="font-size:13px;color:#76606b">客人在 LINE 傳的截圖，直接顯示在這筆預約上</span></div><div class="bt">✓ 收到定金</div></div><div class="card"><div class="h">客人取消時</div><div class="r"><span>24 小時前取消</span><b>定金保留下次用</b></div><div class="r"><span>24 小時內取消</span><b>依規則扣定金</b></div><div class="r"><span>部分扣</span><b>扣 $300、保留 $200</b></div></div>`,
     people: `<div class="wk"><table><tr><th>老師</th><th>一</th><th>二</th><th>三</th><th>四</th><th>五</th><th>六</th><th>日</th></tr><tr><td>Amy</td><td><span class="s1">一店</span></td><td><span class="s1">一店</span></td><td class="off">休</td><td><span class="s1">一店</span></td><td><span class="s1">一店</span></td><td><span class="s2">二店</span></td><td class="off">休</td></tr><tr><td>Kiki</td><td><span class="s2">二店</span></td><td class="off">休</td><td><span class="s2">二店</span></td><td><span class="s2">二店</span></td><td><span class="s1">一店</span></td><td><span class="s1">一店</span></td><td><span class="s2">二店</span></td></tr><tr><td>小雨</td><td><span class="s1">一店</span></td><td><span class="s1">一店</span></td><td><span class="s1">一店</span></td><td class="off">休</td><td class="off">休</td><td><span class="s1">一店</span></td><td><span class="s1">一店</span></td></tr><tr><td>米拉（兼職）</td><td class="off">—</td><td>18–23</td><td class="off">—</td><td>18–23</td><td class="off">—</td><td>13–22</td><td class="off">—</td></tr></table><div style="padding:10px 12px;border-top:1px solid #f1e4e9;color:#76606b">Kiki 週五早上二店、晚上一店，中間自動空 30 分鐘車程</div></div>`,
     box: `<div class="card" style="width:340px"><div class="h">從舊系統匯入・預覽</div><div class="r"><span>顧客</span><b>312 位</b></div><div class="r"><span>儲值餘額</span><b>$186,500</b></div><div class="r"><span>未來預約</span><b>48 筆</b></div><div class="r hi"><span>跟舊系統對帳</span><b>金額相符 ✓</b></div><div class="r"><span>匯入前自動備份</span><b>可以復原</b></div><div class="bt">確認匯入</div></div>`,
+    wallet: `<div class="car"><div class="lc"><div class="top"><small>💳 儲值餘額</small><b>$3,300</b><small>王小姐・會員價適用中</small></div><div class="in"><div class="rw"><span>上次儲值</span><b>12/8 $3,000</b></div><div class="rw"><span>贈送</span><b>$300</b></div></div><div class="pl">顯示明細</div></div><div class="lc"><div class="top" style="background:linear-gradient(135deg,#e2b48c,#b98559)"><small>🔒 定金</small><b>$500</b><small>保留到下次預約折抵</small></div><div class="in"><div class="rw"><span>12/12（六）15:30</span><b>已收</b></div></div><div class="pl">顯示明細</div></div><div class="lc"><div class="top" style="background:linear-gradient(135deg,#b7a3d8,#8a72b8)"><small>✨ 紅利點數</small><b>87 點</b><small>20 點可折 $200</small></div><div class="in"><div class="rw"><span>這個月獲得</span><b>+6 點</b></div></div><div class="pl">顯示明細</div></div></div><div class="phones" style="grid-template-columns:minmax(0,1fr);max-width:260px"><img src="img/wallet.jpg" alt="會員明細頁：儲值餘額、定金、紅利、消費紀錄"></div>`,
+    video: `<div class="lc" style="width:300px"><div class="vid">▶</div><div class="in" style="padding:16px"><small style="color:#b8607a;font-weight:700;letter-spacing:.1em">ABOUT 花漾</small><div style="font-size:18px;font-weight:800;margin:4px 0 6px;line-height:1.35">安靜舒服的小空間<br>專心做好每一雙手</div><div style="color:#8f7f79">一對一服務，不趕時間。歡迎來店裡坐坐，喝杯茶再決定想做什麼款式。</div><span class="tg">一對一服務</span><span class="tg">免費停車</span><span class="tg">一週保固</span></div><div class="bts"><span style="background:#b8607a;color:#fff">📅 立即預約</span><span style="background:#f8f0e7;color:#9c7258">📍 地址交通</span></div></div>`,
+    msg: `<div class="card"><div class="h">LINE 官方帳號訊息則數・12 月</div><div style="padding:12px 14px"><div style="display:flex;justify-content:space-between"><span>本月已用</span><b>3,860 ／ 5,000 則</b></div><div class="meter"><i style="width:77%"></i></div><small style="color:#76606b">還剩 1,140 則・用到 80% 會傳 LINE 提醒老闆</small></div><div class="r"><span>傳給客人（提醒、消費小卡）</span><b>2,940</b></div><div class="r"><span>通知店員</span><b>920</b></div><div class="r"><span>回覆客人</span><b>不算則數</b></div></div>`,
     lock: `<div class="ph"><small>老闆、店長看到</small><b>0912-345-678</b><small>陳小姐・儲值會員</small></div><div class="ph"><small>店員看到</small><b>0912-***-678</b><small>陳小姐・儲值會員</small></div><div class="card"><div class="h">操作紀錄</div><div class="r"><span>14:02 小雨</span><b>改期 #128</b></div><div class="r"><span>13:40 Kiki</span><b>收到定金 #131</b></div><div class="r"><span>11:15 店長</span><b>調整保留定金</b></div></div>`
   };
+  const IMG = (src, alt) => `<img class="shot" src="img/${src}" alt="${alt}">`;
+  const IMGM = (src, alt) => `<img class="shot" style="width:330px;max-width:100%" src="img/${src}" alt="${alt}">`;
   const F = [
-    { ic:'chat', t:'24 小時自動回覆 LINE', q:'手在做指甲，訊息回不了', soon:true,
+    { g:'接客・預約' },
+    { ic:'chat', t:'24 小時自動回覆 LINE', q:'手上在忙客人，訊息回不了', soon:true,
       d:'照你的價目、款式、規定回答客人，直接查空檔、約好時間。半夜傳來的訊息也不會等到隔天。',
-      li:['照店家自己的價目和定金規定回答，不亂開價','聊天裡直接查空檔、約好、收定金截圖','客人臨時改期、加項目，自動重算時間和定金','客訴或特殊狀況轉給真人，店員接手後自動停下','老闆可以隨時一鍵暫停'] },
+      li:['照店家自己的價目和定金規定回答，不亂開價','聊天裡直接查空檔、約好、收定金截圖','客人臨時改期、加項目，自動重算時間和定金','時段滿了，直接幫客人登記候補','客訴或特殊狀況轉給真人，店員接手後自動停下','老闆可以隨時一鍵暫停'] },
     { ic:'phone', t:'線上預約頁', q:'客人不想聊天，只想自己選',
       d:'在 LINE 圖文選單放一個按鈕，客人點開就能預約，不用下載 App。',
-      li:['項目、加購、卸甲延甲照你的價目表顯示','月曆標出哪天快滿了，只看得到真的能約的時間','夜間時段自動加價','會員價、儲值金、保留的定金自動帶入'],
+      li:['項目、加購、卸甲延甲照你的價目表顯示','月曆標出哪天快滿了，只看得到真的能約的時間','夜間時段自動加價','會員價、儲值金、保留的定金自動帶入','有設套組的話，客人也能直接選套組'],
       img:'<div class="phones"><img src="img/book-items.jpg" alt="線上預約頁：選項目"><img src="img/book-time.jpg" alt="線上預約頁：選時間"></div>' },
     { ic:'cal', t:'後台預約表', q:'一眼看完每位老師的今天',
       d:'電腦、平板、手機都能用，點空白格子直接新增，點預約就能改期或取消。',
-      li:['按老師分欄，斜線是老師沒上班的時間','定金收了沒、是不是新客、指定客，一看就知道','兩間店可以一起看，也可以分開看'],
+      li:['按老師分欄，斜線是老師沒上班的時間','定金收了沒、是不是新客、指定客，一看就知道','沒來的客人整格紅底標「未到」，一眼就看到','兩間店可以一起看，也可以分開看'],
       img:'<img class="shot" src="img/calendar.jpg" alt="後台預約表：按老師分欄的一天">' },
-    { ic:'bell', t:'定金、提醒、候補', q:'放鳥、臨時取消，時段白白空掉',
-      d:'預約要付定金才算成功，前一天自動傳 LINE 提醒客人確認。',
-      li:['預約成功自動傳 LINE 通知','前一天自動提醒，客人按一下就確認','有人取消，自動通知排候補的客人補上','多次取消或遲到的客人會被標出來'] },
+    { ic:'bell', t:'定金、提醒、候補', nw:true, q:'放鳥、臨時取消，時段白白空掉',
+      d:'預約要付定金才算成功，前一天自動傳 LINE 提醒客人確認。時段滿了可以排候補，有人取消就自動通知。',
+      li:['預約成功自動傳 LINE 通知','前一天自動提醒，客人按一下就確認','候補可以從線上預約頁、LINE AI 或店員在後台登記','有人取消，照登記順序通知候補客人，按一下就約好','離開始太近來不及通知客人，改通知店員','多次取消或遲到的客人會被標出來'],
+      img: IMG('waitlist.jpg','後台候補名單：每天誰在候補、從哪裡登記') },
     { ic:'back', t:'自動提醒客人回訪', q:'老客人很久沒來也沒人發現',
-      d:'客人做完美甲、接完睫毛，過一段時間自動傳 LINE 提醒該卸甲、該補睫了。',
-      li:['美甲、美睫各自設定幾天後提醒（例如美甲 40 天、美睫 20 天）','客人已經約了下一次，就不會再提醒','後台列出「該聯絡的客人」：常客好久沒來、只來過一次、儲值快用完','可以挑出 2～3 個月沒來的客人，直接發優惠券請他們回來'] },
+      d:'客人做完服務，過一段時間自動傳 LINE 提醒該回來了，例如該卸甲、該補睫、該修剪頭髮。',
+      li:['每種服務各自設定幾天後提醒（例如美甲 40 天、美睫 20 天、剪髮 60 天）','客人已經約了下一次，就不會再提醒','後台列出「該聯絡的客人」：常客好久沒來、只來過一次、儲值快用完','可以挑出 2～3 個月沒來的客人，直接發優惠券請他們回來'] },
+    { ic:'video', t:'店家介紹影片卡片', nw:true, q:'新客人想先看看店裡長什麼樣子',
+      d:'客人點圖文選單的「環境介紹」，就收到一張精緻卡片：上面是店裡的影片，下面是你的服務理念，還有「立即預約」「地址交通」按鈕。',
+      li:['影片、服務理念文字在後台自己換','卡片底下直接按預約、看地址','不經過 AI，不花 AI 費用'] },
+    { g:'顧客・行銷' },
+    { ic:'tag', t:'顧客標籤', nw:true, q:'VIP、敏感肌、需注意，一眼分出來',
+      d:'自己設定標籤（圖示和名字都能改），貼在客人身上，預約和顧客頁都看得到，也能用標籤篩選客人。',
+      li:['最多 20 種標籤，例如 VIP、常客、敏感肌、需注意','顧客列表可以只看某個標籤的客人','改標籤名字，客人身上的標籤跟著改'],
+      img: IMG('tags.jpg','顧客列表用「常客」標籤篩選') },
+    { ic:'wallet', t:'LINE 會員錢包', nw:true, pro:true, q:'客人自己查儲值、點數、消費紀錄',
+      d:'客人在 LINE 點「會員餘額查詢」，馬上收到儲值金、定金、紅利點數的卡片，點開還有完整明細頁。不用店員一筆一筆回。',
+      li:['左右滑看儲值餘額、定金、紅利點數','傳「消費紀錄」看最近幾次做了什麼、哪位老師','明細頁可以看近 6 個月、1 年、全部','只看得到自己的資料，不經過 AI、不花 AI 費用'] },
     { ic:'gift', t:'紅利點數', pro:true, q:'讓客人多來、多花一點',
       d:'結帳自動累積點數，點數夠了下次結帳直接折抵。',
       li:['照你的規則送點，例如每消費 $500 送 1 點','當月壽星、第一次儲值、線上預約都能多送','介紹朋友、IG 打卡可以手動加點','點數折抵分級距，例如 20 點折 $200','結帳後傳給客人的消費小卡，會寫這次拿到幾點'] },
     { ic:'ticket', t:'優惠券', pro:true, q:'節日活動、拉回老客人，券的圖可以自己做',
       d:'自己設定券的種類、自己做券的圖，發給特定客人，結帳時直接套用。',
-      li:['每種券都能上傳店家自己做的圖，發券時連圖一起傳到客人 LINE','折金額、打折都可以，能限定項目和使用期限','一次發給全部會員、當月壽星或久沒來的客人，發之前先看人數','發券時自動傳 LINE 通知客人','客人在 LINE 傳「優惠券」就能看到自己的券','現場出示的券也能在結帳時直接選'] },
+      li:['每種券都能上傳店家自己做的圖，發券時連圖一起傳到客人 LINE','折金額、打折都可以，能限定項目和使用期限','一次發給全部會員、當月壽星、某個標籤或久沒來的客人，發之前先看人數','發券時自動傳 LINE 通知客人','客人在 LINE 傳「優惠券」就能看到自己的券','現場出示的券也能在結帳時直接選'] },
     { ic:'star', t:'刮刮樂', pro:true, q:'結帳完給客人驚喜，封面獎品圖自己做',
       d:'客人結帳後收到一張 LINE 刮刮樂，用手指刮開看獎品。封面和獎品圖都能用店家自己做的圖。',
       li:['刮刮樂封面、每個獎項的圖都能換成店家自己做的圖','獎項和中獎機率自己設定（點數、優惠券或謝謝光臨）','刮中的點數、優惠券自動存進客人帳戶','可以設定有效天數，過期就不能刮','取消結帳時，還沒刮的刮刮樂自動作廢'],
       img:'<div class="phones"><img src="img/scratch-1.jpg" alt="刮刮樂：店家自己做的封面，刮開前"><img src="img/scratch-2.jpg" alt="刮刮樂：刮開後顯示店家自己做的獎品圖"></div>' },
+    { g:'價目・結帳・報表' },
+    { ic:'pack', t:'項目分類、套組', nw:true, q:'價目表整齊，組合價自動算',
+      d:'每個項目歸到自己的分類（例如手部凝膠、美睫、保養），報表就能照分類看。幾個項目或商品可以綁成套組、設組合價。',
+      li:['分類名字自己取，報表照分類統計（例如美甲、美睫、做臉各賺多少）','套組可以放項目也可以放商品，例如「美甲＋美睫 雙享組」','會員可以另外設會員組合價','結帳湊齊套組的東西，自動照組合價算','套組可以選要不要出現在線上預約頁'],
+      img: IMG('package.jpg','套組清單：原價、組合價、有沒有開放線上預約') + IMG('cats.jpg','項目分類設定：主類別對應統計類別') },
     { ic:'coin', t:'定金對帳', q:'每筆定金都要翻截圖對',
       d:'客人傳的轉帳截圖直接掛在那筆預約上，一鍵確認收到。',
       li:['取消時保留、部分扣、沒收都照你的規則自動算','保留的定金下次預約自動折抵','一張截圖付好幾筆預約，自動分攤'] },
+    { ic:'chart', t:'業績報表', nw:true, pro:true, q:'哪天最好做、哪個項目最賺，一看就懂',
+      d:'每天、每週、每月的營收自動整理好，跟上一期比較，還會用白話寫出本期重點。',
+      li:['項目明細：每一筆做了什麼、哪位老師、哪間店，可以篩選、下載 Excel','星期幾業績：哪天最好做、哪天最冷，還有每個時段的熱度','老師排行、每小時產值、新客第二次回來率','熱門項目、付款方式、分店對比、近 12 個月趨勢'],
+      img: IMGM('weekday.jpg','星期幾業績：每天平均營收和時段熱度') + IMG('items.jpg','項目明細：每一筆服務的老師、分類、金額') },
+    { ic:'target', t:'老師業績目標', nw:true, pro:true, q:'這個月還差多少，老師自己就知道',
+      d:'每個月幫每位老師設目標，系統自動算達成率、還差多少、每天平均要做多少。',
+      li:['全店目標和每位老師的目標分開看','照目前速度估算月底會做到多少','業績跟薪資表同一套算法，數字對得起來','沒改目標的月份自動沿用上個月'],
+      img: IMGM('goal.jpg','業績目標：全店和每位老師的達成率') },
+    { ic:'safe', t:'預收款報表', nw:true, pro:true, q:'客人儲值的錢、收的定金，到底還欠客人多少',
+      d:'儲值金、保留定金、預約定金這些「先收錢、還沒服務」的款項，每月收多少、用掉多少、還剩多少，一張表看清楚。',
+      li:['每個月期初、收到、用掉、期末餘額','兩間店可以分開看','每天明細可以下載 Excel 給會計'],
+      img: IMGM('prepaid.jpg','預收款報表：儲值金、保留定金的進出') },
+    { ic:'jar', t:'原物料庫存', nw:true, pro:true, q:'耗材快用完了才發現',
+      d:'凝膠、睫毛、保養品、染劑等耗材記在系統裡，每間店各有自己的庫存，快用完會標「快用完」。',
+      li:['進貨、領用、盤點、兩店互相調貨都有紀錄','自動算平均成本和庫存價值','低於安全量就標出來，不怕臨時缺貨','進貨可以順便記進流水帳的支出'],
+      img: IMGM('stock.jpg','原物料庫存：兩間店各剩多少、哪些快用完') },
+    { g:'管理' },
     { ic:'people', t:'老師班表、兩間店', q:'老師兩間店跑、兼職時間不固定',
       d:'每位老師有自己的班表和會做的項目，系統排客人時會自動避開。',
       li:['兩店之間自動留車程時間','老師不做的項目不會被排到','營業到凌晨、夜間加價都算得出來','老師可以用手機看自己的班表'] },
+    { ic:'msg', t:'LINE 每月訊息則數', nw:true, q:'LINE 官方帳號的免費則數快用完了嗎？',
+      d:'LINE 官方帳號每月主動傳的訊息有則數上限。後台直接顯示這個月用了多少、還剩多少，快用完先通知老闆。',
+      li:['看得到每天傳了幾則、是給客人還是通知店員','用到幾成（例如 80%）自動傳 LINE 提醒老闆','回覆客人的訊息不算則數，只有主動通知才算'] },
     { ic:'box', t:'一鍵搬家', q:'想換系統，舊資料搬不過來',
       d:'從舊系統匯入顧客、儲值餘額和未來預約，換過來第一天就能用。',
-      li:['匯入前先預覽，確認沒問題才寫入','匯入前自動備份，可以復原','我們可以代你設定（選購 $3,000）'] },
+      li:['匯入前先預覽，確認沒問題才寫入','匯入前自動備份，可以復原','以前的消費明細也能匯入，報表接得起來','我們可以代你設定（選購 $3,000）'] },
     { ic:'lock', t:'帳號權限、資料安全', q:'店員會看到客人電話嗎？',
       d:'老闆、店長、店員分開帳號，看到的東西不一樣。',
       li:['店員看不到完整的客人手機號碼','每個人做了什麼都有操作紀錄','資料每天自動備份'] }
   ];
   const list = document.getElementById('flist');
-  list.innerHTML = F.map((f, i) => `<button type="button" class="fi" data-i="${i}"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[f.ic]}</svg></span><span><b>${f.t}${f.soon ? '<span class="soon">搶先登記</span>' : ''}${f.pro ? '<span class="pro">店務版</span>' : ''}</b><small>${f.q}</small></span><span class="go" aria-hidden="true">›</span></button>`).join('');
+  list.innerHTML = F.map((f, i) => f.g ? `<h3 class="fg">${f.g}</h3>` : `<button type="button" class="fi" data-i="${i}"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[f.ic]}</svg></span><span><b>${f.t}${f.soon ? '<span class="soon">AI 加購</span>' : ''}${f.nw ? '<span class="nw">新</span>' : ''}</b><small>${f.q}</small></span><span class="go" aria-hidden="true">›</span></button>`).join('');
   const dlg = document.getElementById('fdlg');
   const open = (f) => {
     document.getElementById('fdlg-t').textContent = f.t;
-    document.getElementById('fdlg-b').innerHTML = `<p>${f.d}</p><ul>${f.li.map(x => `<li>${x}</li>`).join('')}</ul><div class="ill">${f.img || ILL[f.ic] || ''}<p class="illnote">示意畫面，店名和客人都是範例</p></div>${f.soon ? '<p class="note" style="margin-top:14px">AI 自動回覆是加購，目前開放少數店家搶先使用。</p>' : ''}${f.pro ? '<p class="note" style="margin-top:14px">這項包含在店務版（即將推出），要搭配回客的結帳一起用。</p>' : ''}`;
+    document.getElementById('fdlg-b').innerHTML = `<p>${f.d}</p><ul>${f.li.map(x => `<li>${x}</li>`).join('')}</ul><div class="ill">${f.img || ILL[f.ic] || ''}<p class="illnote">示意畫面，店名和客人都是範例</p></div>${f.soon ? '<p class="note" style="margin-top:14px">AI 自動回覆是加購，照用量選輕量／中量／高量。</p>' : ''}`;
     if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
     dlg.scrollTop = 0;
   };
@@ -514,9 +636,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 }
 
 {
-  // 免費試用申請表單（Google 表單）；空白時按鈕只捲到「開始只要三步」
+  // 回客主機網址（試用主機上線後填，例如 https://try.huike.tw）：試玩 → /demo，申請 → /apply。
+  // 還沒填：試玩按鈕捲到「開始只要三步」，申請按鈕用原本的 Google 表單
+  const HUIKE_HOST = 'https://app.huikeapp.com';
   const FORM_URL = 'https://forms.gle/LvCtuDXMAqbcsGF69';
-  if (FORM_URL) for (const a of document.querySelectorAll('a[href="#trial"]')) { a.href = FORM_URL; a.target = '_blank'; a.rel = 'noopener'; }
+  if (HUIKE_HOST) fetch(HUIKE_HOST + '/api/early').then((r) => r.json()).then((j) => { const el = document.getElementById('early-left'); if (el && Number.isFinite(j.left)) el.textContent = j.left; }).catch(() => {});
+  for (const a of document.querySelectorAll('a[data-demo]')) if (HUIKE_HOST) { a.href = HUIKE_HOST + '/demo'; a.target = '_blank'; a.rel = 'noopener'; }
+  for (const a of document.querySelectorAll('a[data-apply]')) { const u = HUIKE_HOST ? HUIKE_HOST + '/apply' : FORM_URL; if (u) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; } }
 }
 </script>
 </body>
