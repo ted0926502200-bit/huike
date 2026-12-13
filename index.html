@@ -338,6 +338,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 .kp span{background:#fff4f7;border-radius:12px;padding:9px 11px;font-size:12px;color:#76606b;line-height:1.35}
 .kp b{display:block;font:700 19px/1.25 'Noto Serif TC',serif;color:#2a1520;margin-top:2px}
 .kp small{display:block;font-size:11px;color:#1f8a5b}
+.pos{margin-top:14px;font:700 clamp(20px,2.6vw,26px)/1.5 "Noto Serif TC",serif;color:var(--rose)}
+.flist{display:block}
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:14px;border:1.5px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer;position:relative}
+.cat .ic{width:40px;height:40px;border-radius:12px;background:var(--blush);display:grid;place-items:center;color:var(--rose);margin-bottom:4px}
+.cat .ic svg{width:22px;height:22px}
+.cat b{font-size:16px}.cat small{font-size:12.5px;color:var(--mute);line-height:1.4}
+.cat em{position:absolute;top:12px;right:12px;font-style:normal;font-size:11px;color:var(--mute)}
+.cat.on{border-color:var(--rose);background:var(--rose);color:#fff}.cat.on small,.cat.on em{color:rgba(255,255,255,.85)}.cat.on .ic{background:rgba(255,255,255,.2);color:#fff}
+.cat:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.catp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px;scroll-margin-top:80px}
+@media(max-width:820px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}.catp{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -440,7 +452,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <section class="band" id="features">
   <div class="wrap">
     <h2>回客能幫你做什麼</h2>
-    <p class="lead" style="color:var(--mute);margin-top:10px;max-width:40em">台中一間實體店每天在用、一路改出來的系統，美甲、美睫、美髮、做臉等預約制店家都適用。點一項看詳細說明和畫面。</p>
+    <p class="pos">不只是幫你安排預約，<br>而是協助你經營整間店。</p>
+    <p class="lead" style="color:var(--mute);margin-top:10px;max-width:40em">台中一間實體店每天在用、一路改出來的系統，美甲、美睫、美髮、做臉等預約制店家都適用。先選一個分類，再點功能看詳細說明和畫面。</p>
     <div class="pvrow">
       <div class="pv" id="video-b"><video src="video/promo-B.mp4?v=1212b" poster="video/poster-B.jpg?v=1212b" muted loop playsinline preload="none" aria-label="回客宣傳影片：老闆管店"></video><button type="button" class="snd" aria-label="開聲音">🔇 開聲音</button></div>
       <div class="t"><h3>有請老師的店，看這支</h3><p>客人直接指定老師、每位老師做了多少和指定客自動分開算、月底薪資單一鍵算好，店員看不到客人完整電話，誰做了什麼都有紀錄。這些都在「全功能」裡。</p></div>
@@ -806,7 +819,27 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       li:['店員看不到完整的客人手機號碼','每個人做了什麼都有操作紀錄','資料每天自動備份'] }
   ];
   const list = document.getElementById('flist');
-  list.innerHTML = F.map((f, i) => f.g ? `<h3 class="fg">${f.g}</h3>` : `<button type="button" class="fi" data-i="${i}"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[f.ic]}</svg></span><span><b>${f.t}${f.soon ? '<span class="soon">AI 加購</span>' : ''}${f.nw ? '<span class="nw">新</span>' : ''}</b><small>${f.q}</small></span><span class="go" aria-hidden="true">›</span></button>`).join('');
+  const CATS = [
+    { n:'智慧接客', ic:'chat', d:'預約、定金、提醒一次搞定', ts:['24 小時自動回覆 LINE','線上預約頁','後台預約表','定金、提醒、候補'] },
+    { n:'會員管理', ic:'tag', d:'記住每位客人，讓她再回來', ts:['顧客標籤','LINE 會員錢包','紅利點數','自動提醒客人回訪'] },
+    { n:'品牌行銷', ic:'ticket', d:'優惠、驚喜、店家形象', ts:['優惠券','刮刮樂','店家介紹影片卡片','LINE 每月訊息則數'] },
+    { n:'財務管理', ic:'coin', d:'每一筆錢都對得起來', ts:['定金對帳','預收款報表','櫃檯流水帳'] },
+    { n:'營運分析', ic:'chart', d:'哪天好做、誰做最多', ts:['業績報表','老師業績目標'] },
+    { n:'員工管理', ic:'people', d:'班表、薪資自動算', ts:['老師班表、兩間店','薪資單一鍵算好'] },
+    { n:'庫存管理', ic:'jar', d:'耗材、價目、套組', ts:['原物料庫存','項目分類、套組'] },
+    { n:'資料安全', ic:'lock', d:'權限、備份、搬家', ts:['帳號權限、資料安全','一鍵搬家'] }
+  ];
+  const fItem = (f, i) => `<button type="button" class="fi" data-i="${i}"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[f.ic]}</svg></span><span><b>${f.t}${f.soon ? '<span class="soon">AI 加購</span>' : ''}${f.nw ? '<span class="nw">新</span>' : ''}</b><small>${f.q}</small></span><span class="go" aria-hidden="true">›</span></button>`;
+  list.innerHTML = '<div class="cats">' + CATS.map((c, k) => `<button type="button" class="cat${k ? '' : ' on'}" data-k="${k}" aria-expanded="${k ? 'false' : 'true'}"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[c.ic]}</svg></span><b>${c.n}</b><small>${c.d}</small><em>${c.ts.length} 項</em></button>`).join('') + '</div><div class="catp" id="catp"></div>';
+  const catp = document.getElementById('catp');
+  const showCat = (k, scroll) => {
+    const c = CATS[k];
+    catp.innerHTML = `<h3 class="fg">${c.n}</h3>` + c.ts.map(t => { const i = F.findIndex(f => f.t === t); return i < 0 ? '' : fItem(F[i], i); }).join('');
+    list.querySelectorAll('.cat').forEach(b => { const on = +b.dataset.k === k; b.classList.toggle('on', on); b.setAttribute('aria-expanded', on); });
+    if (scroll) catp.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
+  showCat(0);
+  list.addEventListener('click', (e) => { const c = e.target.closest('.cat'); if (c) showCat(+c.dataset.k, true); });
 
   const dlg = document.getElementById('fdlg');
   const open = (f) => {
