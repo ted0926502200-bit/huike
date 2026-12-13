@@ -294,6 +294,25 @@ details p{margin-top:8px;color:var(--mute);font-size:16px}
 .final .btn.g:hover{background:rgba(255,255,255,.12)}
 footer{padding:28px 0 40px;font-size:14px;color:var(--mute)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+.kick{font-size:14px;font-weight:700;color:var(--rose);letter-spacing:.08em;margin-bottom:6px}
+.proof{background:var(--blush2)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:24px 0 14px}
+.stats div{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px}
+.stats b{display:block;font-family:"Noto Serif TC",serif;font-size:clamp(34px,4vw,46px);line-height:1;color:var(--rose)}
+.stats b small{font-size:.45em;margin-left:2px}
+.stats span{display:block;margin-top:8px;font-size:15px;color:var(--mute);line-height:1.5}
+.igrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:22px}
+.igrid div{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-size:14px;font-weight:700;line-height:1.35}
+.igrid i{width:52px;height:52px;border-radius:14px;background:var(--blush);display:grid;place-items:center;color:var(--rose)}
+.igrid svg{width:26px;height:26px}
+.igrid .soon{font-size:11px;padding:1px 7px;margin:0;vertical-align:0}
+.aisec{padding-top:clamp(48px,7vw,96px)}
+.aihead .lead2{font-size:18px;color:var(--mute);margin-top:12px;max-width:40em}
+.aistats{display:flex;flex-wrap:wrap;gap:12px 28px;margin:18px 0}
+.aistats b{display:block;font-size:24px;color:var(--rose)}
+.aistats span{font-size:14px;color:var(--mute)}
+.cta2{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+@media(max-width:820px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.igrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -328,25 +347,79 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <header class="hero" id="top">
   <div class="wrap top">
     <div>
-      <h1>老師專心做客人，<br>LINE 交給回客</h1>
-      <p class="lead">客人問價錢、問空檔、問地址，這些簡單又冗長的訊息，回客 24 小時幫你秒回，直接約好時間、收好定金。一則都不漏，也不用放下手上的客人。</p>
+      <h1>老師專心做客人，<br>預約交給回客</h1>
+      <p class="lead">客人從 LINE 點一下就能自己選老師、選時間、付定金，前一天自動提醒，預約表、結帳、顧客紀錄都在同一個地方。不用下載 App，手機打開就能用。</p>
     </div>
     <div class="side2">
       <div class="pvbox" id="videos"><div class="pv"><video src="video/promo-F.mp4?v=1212" poster="video/poster-F.jpg?v=1212" muted autoplay loop playsinline preload="auto" aria-label="回客 15 秒短片"></video><button type="button" class="snd" aria-label="開聲音">🔇 開聲音</button></div><p class="pvmore">更多影片：<a href="#video-e">▶ 不是只有美甲</a><a href="#video-d">▶ 客人放鳥</a><a href="#video-a">▶ 一人工作室</a><a href="#video-b">▶ 老闆管店</a><a href="#video-c">▶ AI 自動回客人體驗</a></p></div>
       <div class="cta">
-        <a class="btn p" href="#trial" data-demo>AI 自動回客人體驗</a>
-        <a class="btn g" href="#trial" data-apply>申請免費試用 14 天</a>
+        <a class="btn p" href="#trial" data-apply>申請免費試用 14 天</a>
+        <a class="btn g" href="#ai">加購 AI 自動回客人</a>
       </div>
-      <div class="facts"><span>上傳價目表就能試</span><span>免費試用 14 天</span><span>分批開放・台中優先</span></div>
+      <div class="facts"><span>免費試用 14 天</span><span>不用下載 App</span><span>分批開放・台中優先</span></div>
     </div>
   </div>
 
+</header>
+
+<section class="band proof" id="proof">
+  <div class="wrap">
+    <p class="kick">真實數字・不是示意</p>
+    <h2>台中一間兩店美甲沙龍，每天都在用</h2>
+    <div class="stats">
+      <div><b>42<small>%</small></b><span>預約是客人自己從 LINE 約好的，不用店員一個一個回</span></div>
+      <div><b>2.4<small>%</small></b><span>未到率：兩週 164 位客人，只有 4 位沒來</span></div>
+      <div><b>59<small>次</small></b><span>前一天自動提醒客人，店員一則都不用傳</span></div>
+      <div><b>103<small>筆</small></b><span>預約先收好定金才算數，放鳥定金照扣、時段不白空</span></div>
+    </div>
+    <p class="note">S&amp;K 美甲（西屯、北屯兩店）11/29～12/12 系統裡的真實紀錄，沒有放任何客人資料。</p>
+  </div>
+</section>
+
+<section class="band glance" id="glance">
+  <div class="wrap">
+    <h2>一眼看完回客有什麼</h2>
+    <div class="igrid" id="igrid"></div>
+    <p class="note" style="margin-top:14px">想看每一項怎麼用，往下看「回客能幫你做什麼」。</p>
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="wrap">
+    <h2>回客能幫你做什麼</h2>
+    <p class="lead" style="color:var(--mute);margin-top:10px;max-width:40em">台中一間實體店每天在用、一路改出來的系統，美甲、美睫、美髮、做臉等預約制店家都適用。點一項看詳細說明和畫面。</p>
+    <div class="pvrow">
+      <div class="pv" id="video-b"><video src="video/promo-B.mp4?v=1212b" poster="video/poster-B.jpg?v=1212b" muted loop playsinline preload="none" aria-label="回客宣傳影片：老闆管店"></video><button type="button" class="snd" aria-label="開聲音">🔇 開聲音</button></div>
+      <div class="t"><h3>有請老師的店，看這支</h3><p>客人直接指定老師、每位老師做了多少和指定客自動分開算、月底薪資單一鍵算好，店員看不到客人完整電話，誰做了什麼都有紀錄。這些都在「全功能」裡。</p></div>
+    </div>
+    <div style="margin-top:28px"></div>
+    <div class="flist" id="flist"></div>
+    <p class="note" style="margin-top:14px">畫面為示範資料，客人姓名都是範例。</p>
+  </div>
+</section>
+<dialog id="fdlg" aria-labelledby="fdlg-t">
+  <div class="dhead"><h3 id="fdlg-t"></h3><button type="button" id="fdlg-x" aria-label="關閉">✕</button></div>
+  <div id="fdlg-b"></div>
+</dialog>
+
+<section class="aisec" id="ai">
+  <div class="wrap aihead">
+    <p class="kick">加購・AI 自動回客人</p>
+    <h2>下班、半夜、忙著做客人，LINE 也有人回</h2>
+    <p class="lead2">客人問價錢、問空檔、問地址，這些簡單又冗長的訊息，AI 照你的價目和規定秒回，直接約好時間、收好定金。不確定的才轉給真人。</p>
+    <div class="aistats">
+      <div><b>873 則</b><span>S&amp;K 9 天裡 AI 回的訊息</span></div>
+      <div><b>187 則</b><span>是晚上 10 點到早上 10 點回的</span></div>
+      <div><b>8 秒</b><span>平均回覆時間</span></div>
+    </div>
+    <div class="cta2"><a class="btn p" href="#trial" data-demo>AI 自動回客人體驗</a><span class="note">上傳你的價目表照片，扮成客人問問看</span></div>
+  </div>
   <div class="stage" aria-label="示意：半夜客人傳 LINE，回客直接約好">
     <svg class="bottle" viewBox="0 0 200 320" aria-hidden="true"><rect x="70" y="0" width="60" height="90" rx="10" fill="#fff"/><path d="M30 120c0-17 13-30 30-30h80c17 0 30 13 30 30v170c0 17-13 30-30 30H60c-17 0-30-13-30-30z" fill="#fff"/></svg>
     <div class="wrap">
       <div class="side">
         <div class="row"><b>23:42</b><p>老師都下班了，客人傳來訊息。</p></div>
-        <div class="row"><b>3 秒</b><p>回客照你的價目和規定回覆，列出真的空著的時段。</p></div>
+        <div class="row"><b>8 秒</b><p>回客照你的價目和規定回覆，列出真的空著的時段。</p></div>
       </div>
       <div class="phone">
         <div class="screen">
@@ -371,25 +444,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     </div>
     <p class="cap">示意對話，店名和老師都是範例</p>
   </div>
-</header>
-
-<section class="band" id="features">
-  <div class="wrap">
-    <h2>回客能幫你做什麼</h2>
-    <p class="lead" style="color:var(--mute);margin-top:10px;max-width:40em">台中一間實體店每天在用、一路改出來的系統，美甲、美睫、美髮、做臉等預約制店家都適用。點一項看詳細說明和畫面。</p>
-    <div class="pvrow">
-      <div class="pv" id="video-b"><video src="video/promo-B.mp4?v=1212b" poster="video/poster-B.jpg?v=1212b" muted loop playsinline preload="none" aria-label="回客宣傳影片：老闆管店"></video><button type="button" class="snd" aria-label="開聲音">🔇 開聲音</button></div>
-      <div class="t"><h3>有請老師的店，看這支</h3><p>客人直接指定老師、每位老師做了多少和指定客自動分開算、月底薪資單一鍵算好，店員看不到客人完整電話，誰做了什麼都有紀錄。這些都在「全功能」裡。</p></div>
-    </div>
-    <div style="margin-top:28px"></div>
-    <div class="flist" id="flist"></div>
-    <p class="note" style="margin-top:14px">畫面為示範資料，客人姓名都是範例。</p>
-  </div>
 </section>
-<dialog id="fdlg" aria-labelledby="fdlg-t">
-  <div class="dhead"><h3 id="fdlg-t"></h3><button type="button" id="fdlg-x" aria-label="關閉">✕</button></div>
-  <div id="fdlg-b"></div>
-</dialog>
 
 <section class="band" id="more-videos">
   <div class="wrap">
@@ -520,6 +575,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       <h2>常見問題</h2>
       <div style="margin-top:20px">
         <details open><summary>要換掉我現在的 LINE 官方帳號嗎？</summary><p>不用。接在你現在的官方帳號上，客人加的好友、聊天紀錄都還在。</p></details>
+        <details><summary>回客跟其他預約系統差在哪？</summary><p>一般預約系統讓客人自己選時間、自動提醒。回客也有，另外多了三件事：一、加購 AI 後，客人在 LINE 聊天問的價錢、空檔、地址，AI 會直接回、直接約好、算好定金，不用客人自己點預約頁；二、定金截圖掛在那筆預約上，取消時保留、扣多少照你的規則自動算；三、薪資照每位老師不同的抽成算、流水帳每天對帳，是一間實體店每天用、一路改出來的。</p></details>
         <details><summary>老師很多，價錢會變貴嗎？</summary><p>照老師人數算：含 1 位老師年繳每月 $590，每多 1 位 ＋$350；加 AI 客服另外照則數加。一人工作室只要預約表 $390（含線上預約、定金、提醒、簡單結帳和每月收入），想要 AI 自動回覆也可以加購（輕量合計 $780）；含 AI 客服前 30 家一直續約都是 $790（一般價 $980）。目前購買方案敬請期待，先開放免費試用，試用店家可以優先購買。</p></details>
         <details><summary>我用免費行事曆記預約就好，預約版差在哪？</summary><p>行事曆只有你自己看得到。預約版讓客人從 LINE 自己選時間、付定金，前一天自動提醒，客人按「確認會到」；來了直接結帳扣定金，每個月收多少、每位客人花多少都幫你記好。</p></details>
         <details><summary>要下載 App 嗎？</summary><p>不用。後台用瀏覽器開，手機、平板、電腦都可以；客人在 LINE 裡就能預約。</p></details>
@@ -534,7 +590,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <section class="band final" id="contact">
   <div class="wrap">
     <div>
-      <h2>今晚的訊息，讓回客幫你回</h2>
+      <h2>讓客人自己約，你專心做客人</h2>
       <p style="margin-top:10px;opacity:.9">加 LINE 跟我們聊聊你的店，我們會幫你看適不適合。</p>
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:12px">
@@ -684,6 +740,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   ];
   const list = document.getElementById('flist');
   list.innerHTML = F.map((f, i) => f.g ? `<h3 class="fg">${f.g}</h3>` : `<button type="button" class="fi" data-i="${i}"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[f.ic]}</svg></span><span><b>${f.t}${f.soon ? '<span class="soon">AI 加購</span>' : ''}${f.nw ? '<span class="nw">新</span>' : ''}</b><small>${f.q}</small></span><span class="go" aria-hidden="true">›</span></button>`).join('');
+
+  const G = [['phone','線上預約頁'],['cal','預約表'],['bell','定金・提醒・候補'],['back','回訪提醒'],['coin','定金對帳'],['people','老師班表・兩店'],['tag','顧客標籤'],['wallet','會員錢包'],['gift','紅利點數'],['ticket','優惠券'],['chart','業績報表'],['box','一鍵搬家'],['pack','套組・分類'],['target','老師目標'],['safe','預收款報表'],['jar','原物料庫存'],['lock','權限・備份'],['chat','AI 自動回覆',1]];
+  document.getElementById('igrid').innerHTML = G.map(([k,t,ai]) => `<div><i><svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg></i>${t}${ai ? '<span class="soon">加購</span>' : ''}</div>`).join('');
   const dlg = document.getElementById('fdlg');
   const open = (f) => {
     document.getElementById('fdlg-t').textContent = f.t;
