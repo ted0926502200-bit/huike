@@ -365,13 +365,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <section class="band proof" id="proof">
   <div class="wrap">
     <p class="kick">一週實測・真實數字</p>
-    <h2>台中一間兩店美甲沙龍，每天都在用</h2>
+    <h2>台中一間美甲沙龍，每天都在用</h2>
     <div class="stats">
       <div><b>76<small>%</small></b><span>LINE 來的預約，客人自己就約好了，一週 $68,378 的生意不用店員回一則</span></div>
       <div><b>2.5<small>%</small></b><span>未到率。80 位客人只有 2 位沒來，定金 $1,000 照扣</span></div>
       <div><b>$35,599</b><span>一週先收進來的定金，客人來之前錢就到了</span></div>
     </div>
-    <p class="note">S&amp;K 美甲（西屯、北屯兩店）2026/12/6～12/12 一週系統裡的真實紀錄，沒有放任何客人資料。</p>
+    <p class="note">台中一間美甲沙龍 2026/12/6～12/12 一週系統裡的真實紀錄，沒有放任何客人資料。</p>
   </div>
 </section>
 
@@ -411,7 +411,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       <div><b>159 則</b><span>是晚上 10 點到早上 10 點，下班後幫你回的</span></div>
       <div><b>$47,484</b><span>AI 自己在聊天裡約好的 29 筆生意</span></div>
     </div>
-    <p class="note" style="margin:-8px 0 16px">一週實測：S&amp;K 美甲 2026/12/6～12/12 的真實紀錄。</p>
+    <p class="note" style="margin:-8px 0 16px">一週實測：台中一間美甲沙龍 2026/12/6～12/12 的真實紀錄。</p>
     <div class="cta2"><a class="btn p" href="#trial" data-demo>AI 自動回客人體驗</a><span class="note">上傳你的價目表照片，扮成客人問問看</span></div>
   </div>
   <div class="stage" aria-label="示意：半夜客人傳 LINE，回客直接約好">
@@ -741,7 +741,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
   const list = document.getElementById('flist');
   list.innerHTML = F.map((f, i) => f.g ? `<h3 class="fg">${f.g}</h3>` : `<button type="button" class="fi" data-i="${i}"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[f.ic]}</svg></span><span><b>${f.t}${f.soon ? '<span class="soon">AI 加購</span>' : ''}${f.nw ? '<span class="nw">新</span>' : ''}</b><small>${f.q}</small></span><span class="go" aria-hidden="true">›</span></button>`).join('');
 
-  const G = [['phone','線上預約頁'],['cal','預約表'],['bell','定金・提醒・候補'],['back','回訪提醒'],['coin','定金對帳'],['people','老師班表・兩店'],['tag','顧客標籤'],['wallet','會員錢包'],['gift','紅利點數'],['ticket','優惠券'],['chart','業績報表'],['box','一鍵搬家'],['pack','套組・分類'],['target','老師目標'],['safe','預收款報表'],['jar','原物料庫存'],['lock','權限・備份'],['chat','AI 自動回覆',1]];
+  const G = [['phone','線上預約頁'],['cal','預約表'],['bell','定金・提醒・候補'],['back','回訪提醒'],['coin','定金對帳'],['people','老師班表・分店'],['tag','顧客標籤'],['wallet','會員錢包'],['gift','紅利點數'],['ticket','優惠券'],['chart','業績報表'],['box','一鍵搬家'],['pack','套組・分類'],['target','老師目標'],['safe','預收款報表'],['jar','原物料庫存'],['lock','權限・備份'],['chat','AI 自動回覆',1]];
   document.getElementById('igrid').innerHTML = G.map(([k,t,ai]) => `<div><i><svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg></i>${t}${ai ? '<span class="soon">加購</span>' : ''}</div>`).join('');
   const dlg = document.getElementById('fdlg');
   const open = (f) => {
