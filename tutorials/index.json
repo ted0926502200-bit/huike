@@ -1,0 +1,397 @@
+{
+ "setup": {
+  "title": "開店設定",
+  "desc": "營業時間、項目價錢、定金，3 分鐘開好店",
+  "keywords": [
+   "開店",
+   "精靈",
+   "營業時間",
+   "項目",
+   "價錢",
+   "價目表",
+   "第一次",
+   "設定",
+   "定金"
+  ],
+  "url": "https://huikeapp.com/tutorials/setup.mp4",
+  "poster": "https://huikeapp.com/tutorials/setup.jpg",
+  "for": "all",
+  "plan": "all"
+ },
+ "line": {
+  "title": "接上 LINE 官方帳號",
+  "desc": "照 4 個步驟接好，客人在 LINE 就能預約、收提醒",
+  "keywords": [
+   "LINE",
+   "官方帳號",
+   "Messaging",
+   "API",
+   "Webhook",
+   "串接",
+   "綁定",
+   "channel"
+  ],
+  "url": "https://huikeapp.com/tutorials/line.mp4",
+  "poster": "https://huikeapp.com/tutorials/line.jpg",
+  "for": "all",
+  "plan": "all"
+ },
+ "booking-solo": {
+  "title": "新增・改期・取消預約",
+  "desc": "幫客人排預約，改時間、取消都在同一個視窗",
+  "keywords": [
+   "預約",
+   "新增預約",
+   "改期",
+   "取消",
+   "改時間",
+   "排客人",
+   "預約表"
+  ],
+  "url": "https://huikeapp.com/tutorials/booking-solo.mp4",
+  "poster": "https://huikeapp.com/tutorials/booking-solo.jpg",
+  "for": "solo",
+  "plan": "all"
+ },
+ "booking-multi": {
+  "title": "新增・改期・取消預約",
+  "desc": "在預約表幫客人排老師、排時間，改期取消都在同一個視窗",
+  "keywords": [
+   "預約",
+   "新增預約",
+   "改期",
+   "取消",
+   "換老師",
+   "排老師",
+   "預約表"
+  ],
+  "url": "https://huikeapp.com/tutorials/booking-multi.mp4",
+  "poster": "https://huikeapp.com/tutorials/booking-multi.jpg",
+  "for": "multi",
+  "plan": "all"
+ },
+ "today": {
+  "title": "今日首頁",
+  "desc": "今天幾位客人、收了多少，要處理的事，一頁看完",
+  "keywords": [
+   "今日",
+   "首頁",
+   "今天",
+   "待處理",
+   "收入"
+  ],
+  "url": "https://huikeapp.com/tutorials/today.mp4",
+  "poster": "https://huikeapp.com/tutorials/today.jpg",
+  "for": "solo",
+  "plan": "all"
+ },
+ "planner": {
+  "title": "月曆與我的行事曆",
+  "desc": "客人預約看月曆，自己的行程、不接客的日子也排進來",
+  "keywords": [
+   "月曆",
+   "行事曆",
+   "私人行程",
+   "不接客",
+   "休假",
+   "貼圖",
+   "手帳"
+  ],
+  "url": "https://huikeapp.com/tutorials/planner.mp4",
+  "poster": "https://huikeapp.com/tutorials/planner.jpg",
+  "for": "solo",
+  "plan": "all"
+ },
+ "selfbook": {
+  "title": "線上預約頁",
+  "desc": "客人在 LINE 自己選項目、選時間，定金自動算好",
+  "keywords": [
+   "線上預約",
+   "自助預約",
+   "預約連結",
+   "客人自己約",
+   "選時間"
+  ],
+  "url": "https://huikeapp.com/tutorials/selfbook.mp4",
+  "poster": "https://huikeapp.com/tutorials/selfbook.jpg",
+  "for": "all",
+  "plan": "all"
+ },
+ "deposit": {
+  "title": "預約規則・定金",
+  "desc": "定金、熟客先約、客人篩選，自己改期、定金逾時",
+  "keywords": [
+   "定金",
+   "訂金",
+   "押金",
+   "預約規則",
+   "熟客先約",
+   "客人篩選",
+   "定金逾時",
+   "改期",
+   "取消規則"
+  ],
+  "url": "https://huikeapp.com/tutorials/rules.mp4",
+  "poster": "https://huikeapp.com/tutorials/rules.jpg",
+  "for": "all",
+  "plan": "all"
+ },
+ "checkout": {
+  "title": "結帳",
+  "desc": "項目自動帶好，折扣、扣定金、付款一次完成",
+  "keywords": [
+   "結帳",
+   "扣定金",
+   "折扣",
+   "付款方式",
+   "加價",
+   "消費小卡",
+   "找零"
+  ],
+  "url": "https://huikeapp.com/tutorials/checkout.mp4",
+  "poster": "https://huikeapp.com/tutorials/checkout.jpg",
+  "for": "all",
+  "plan": "store"
+ },
+ "wallet": {
+  "title": "顧客：儲值・定金・標籤",
+  "desc": "找客人、幫客人儲值，定金餘額、點數、標籤都在這",
+  "keywords": [
+   "顧客",
+   "客人",
+   "儲值",
+   "定金餘額",
+   "點數",
+   "標籤",
+   "會員",
+   "錢包"
+  ],
+  "url": "https://huikeapp.com/tutorials/wallet.mp4",
+  "poster": "https://huikeapp.com/tutorials/wallet.jpg",
+  "for": "all",
+  "plan": "store"
+ },
+ "ledger-solo": {
+  "title": "流水帳・關帳",
+  "desc": "抽屜該有多少錢、記支出，收班點錢關帳",
+  "keywords": [
+   "流水帳",
+   "關帳",
+   "點錢",
+   "支出",
+   "抽屜",
+   "現金",
+   "對帳"
+  ],
+  "url": "https://huikeapp.com/tutorials/ledger-solo.mp4",
+  "poster": "https://huikeapp.com/tutorials/ledger-solo.jpg",
+  "for": "solo",
+  "plan": "store"
+ },
+ "analytics-solo": {
+  "title": "收入分析・對帳明細",
+  "desc": "這個月賺多少、比上個月如何，每一筆錢怎麼收的",
+  "keywords": [
+   "收入",
+   "業績",
+   "報表",
+   "對帳",
+   "每月",
+   "比上月"
+  ],
+  "url": "https://huikeapp.com/tutorials/analytics-solo.mp4",
+  "poster": "https://huikeapp.com/tutorials/analytics-solo.jpg",
+  "for": "solo",
+  "plan": "store"
+ },
+ "analytics-multi": {
+  "title": "業績分析・目標・項目明細",
+  "desc": "全店營收、老師排行，每位老師的目標和首頁",
+  "keywords": [
+   "業績",
+   "報表",
+   "目標",
+   "項目明細",
+   "老師排行",
+   "營收"
+  ],
+  "url": "https://huikeapp.com/tutorials/analytics-multi.mp4",
+  "poster": "https://huikeapp.com/tutorials/analytics-multi.jpg",
+  "for": "multi",
+  "plan": "store"
+ },
+ "home-solo": {
+  "title": "我的首頁",
+  "desc": "今天的預約、本月業績，該回流的客人，一頁看完",
+  "keywords": [
+   "我的首頁",
+   "個人首頁",
+   "業績",
+   "目標",
+   "回流"
+  ],
+  "url": "https://huikeapp.com/tutorials/home-solo.mp4",
+  "poster": "https://huikeapp.com/tutorials/home-solo.jpg",
+  "for": "solo",
+  "plan": "all"
+ },
+ "staff-shift": {
+  "title": "員工・班表・打卡",
+  "desc": "加老師、排班、排休假，平板拍照打卡、出勤統計",
+  "keywords": [
+   "員工",
+   "老師",
+   "班表",
+   "排班",
+   "休假",
+   "請假",
+   "打卡",
+   "出勤"
+  ],
+  "url": "https://huikeapp.com/tutorials/staff-shift.mp4",
+  "poster": "https://huikeapp.com/tutorials/staff-shift.jpg",
+  "for": "multi",
+  "plan": "all"
+ },
+ "payroll": {
+  "title": "薪資表・薪資單",
+  "desc": "每位老師設自己的算法，每月薪資自動算好",
+  "keywords": [
+   "薪資",
+   "薪水",
+   "抽成",
+   "底薪",
+   "獎金",
+   "薪資單"
+  ],
+  "url": "https://huikeapp.com/tutorials/payroll.mp4",
+  "poster": "https://huikeapp.com/tutorials/payroll.jpg",
+  "for": "multi",
+  "plan": "store"
+ },
+ "works": {
+  "title": "作品集",
+  "desc": "上傳作品照片、影片，客人看喜歡直接預約這款",
+  "keywords": [
+   "作品集",
+   "作品",
+   "照片",
+   "影片",
+   "款式"
+  ],
+  "url": "https://huikeapp.com/tutorials/works.mp4",
+  "poster": "https://huikeapp.com/tutorials/works.jpg",
+  "for": "all",
+  "plan": "all"
+ },
+ "coupon": {
+  "title": "紅利・優惠券・刮刮樂",
+  "desc": "送點數、做優惠券、批次發券，生日禮、刮刮樂讓客人再回來",
+  "keywords": [
+   "優惠券",
+   "紅利",
+   "點數",
+   "批次發券",
+   "生日",
+   "刮刮樂",
+   "折價"
+  ],
+  "url": "https://huikeapp.com/tutorials/coupon.mp4",
+  "poster": "https://huikeapp.com/tutorials/coupon.jpg",
+  "for": "all",
+  "plan": "store"
+ },
+ "ai": {
+  "title": "AI 客服",
+  "desc": "AI 在 LINE 幫妳回客人、排預約，不會的轉給妳",
+  "keywords": [
+   "AI",
+   "客服",
+   "自動回覆",
+   "真人接手",
+   "對話",
+   "黑名單"
+  ],
+  "url": "https://huikeapp.com/tutorials/ai.mp4",
+  "poster": "https://huikeapp.com/tutorials/ai.jpg",
+  "for": "all",
+  "plan": "all"
+ },
+ "remind": {
+  "title": "自動提醒・預約卡片",
+  "desc": "前一天提醒、預約卡片、消費小卡，LINE 自動幫妳傳",
+  "keywords": [
+   "提醒",
+   "前一天提醒",
+   "預約卡片",
+   "消費小卡",
+   "通知"
+  ],
+  "url": "https://huikeapp.com/tutorials/remind.mp4",
+  "poster": "https://huikeapp.com/tutorials/remind.jpg",
+  "for": "all",
+  "plan": "all"
+ },
+ "import": {
+  "title": "從舊系統搬資料",
+  "desc": "客人名單、儲值、定金、紅利，以前的消費紀錄一起搬過來",
+  "keywords": [
+   "匯入",
+   "搬資料",
+   "舊系統",
+   "isoPOS",
+   "Excel",
+   "客人名單",
+   "消費紀錄"
+  ],
+  "url": "https://huikeapp.com/tutorials/import.mp4",
+  "poster": "https://huikeapp.com/tutorials/import.jpg",
+  "for": "all",
+  "plan": "all"
+ },
+ "style": {
+  "title": "我的風格・可預約日期圖",
+  "desc": "後台換成妳喜歡的樣子，一鍵做出可預約日期圖貼 IG",
+  "keywords": [
+   "我的風格",
+   "主題",
+   "背景",
+   "顏色",
+   "可預約日期圖",
+   "IG"
+  ],
+  "url": "https://huikeapp.com/tutorials/style.mp4",
+  "poster": "https://huikeapp.com/tutorials/style.jpg",
+  "for": "all",
+  "plan": "all"
+ },
+ "consent": {
+  "title": "電子同意書",
+  "desc": "用現成範本改一改，客人在手機上就能簽",
+  "keywords": [
+   "同意書",
+   "簽名",
+   "問卷",
+   "電子同意書"
+  ],
+  "url": "https://huikeapp.com/tutorials/consent.mp4",
+  "poster": "https://huikeapp.com/tutorials/consent.jpg",
+  "for": "all",
+  "plan": "store"
+ },
+ "boss": {
+  "title": "老闆總覽・流失預警・空檔推播",
+  "desc": "今天賺多少、哪些常客快不來了，臨時空檔馬上通知",
+  "keywords": [
+   "老闆總覽",
+   "流失預警",
+   "空檔推播",
+   "常客",
+   "臨時空檔"
+  ],
+  "url": "https://huikeapp.com/tutorials/boss.mp4",
+  "poster": "https://huikeapp.com/tutorials/boss.jpg",
+  "for": "all",
+  "plan": "store"
+ }
+}
