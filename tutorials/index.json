@@ -188,6 +188,24 @@
   "for": "solo",
   "plan": "store"
  },
+ "ledger-multi": {
+  "title": "流水帳・關帳",
+  "desc": "抽屜該有多少錢、記支出，收班點錢關帳",
+  "keywords": [
+   "流水帳",
+   "關帳",
+   "點錢",
+   "支出",
+   "抽屜",
+   "現金",
+   "對帳",
+   "轉帳"
+  ],
+  "url": "https://huikeapp.com/tutorials/ledger-multi.mp4",
+  "poster": "https://huikeapp.com/tutorials/ledger-multi.jpg",
+  "for": "multi",
+  "plan": "store"
+ },
  "analytics-solo": {
   "title": "收入分析・對帳明細",
   "desc": "這個月賺多少、比上個月如何，每一筆錢怎麼收的",
