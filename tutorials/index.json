@@ -411,5 +411,28 @@
   "poster": "https://huikeapp.com/tutorials/boss.jpg",
   "for": "all",
   "plan": "store"
+ },
+ "beauty-rules": {
+  "title": "美容店預約規則",
+  "desc": "新客／舊客限定課程、床位數、沒收定金的改期期限、顯示課程時長",
+  "keywords": [
+   "美容",
+   "美體",
+   "按摩",
+   "床位",
+   "床",
+   "新客限定",
+   "舊客限定",
+   "首次體驗",
+   "改期期限",
+   "取消期限",
+   "沒收定金",
+   "時長",
+   "課程時間"
+  ],
+  "url": "https://huikeapp.com/tutorials/beauty-rules.mp4",
+  "poster": "https://huikeapp.com/tutorials/beauty-rules.jpg",
+  "for": "all",
+  "plan": "all"
  }
 }
