@@ -385,10 +385,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 .stick.on{transform:none}
 @media(max-width:760px){.stick{display:flex}footer{padding-bottom:90px}}
 @media(prefers-reduced-motion:reduce){.stick{transition:none}}
+/* 加 LINE 聊聊（回客官方 LINE @649gkcow） */
+.btn.ln{background:#06c755;border-color:#06c755;color:#fff}
+.btn.ln:hover{background:#05b34c;border-color:#05b34c}
+.btn.ln svg{width:22px;height:22px;flex:none}
+nav .links a.lnk{color:light-dark(#05863a,#4fe08b);font-weight:700}
+#mnav a.lnm{margin:8px max(5vw,16px) 0;justify-content:center;border-radius:999px;background:#06c755;color:#fff;padding:13px}
+#mnav a.lnm span{width:auto}
+.final .btn.ln{background:#06c755;border-color:#fff;color:#fff}
+.lqr{display:flex;align-items:center;gap:14px;background:#fff;color:#2a1520;border-radius:18px;padding:12px 16px 12px 12px}
+.lqr img{width:112px;height:112px;display:block}
+.lqr b{display:block;font-size:16px}.lqr small{display:block;font-size:13px;color:#76606b;line-height:1.5}
+.final .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+@media(max-width:760px){.lqr{display:none}}
+.stick{gap:10px}
+.stick .btn.ln{width:auto;flex:none;padding:0 16px}
 .seo-links{display:flex;gap:8px 16px;flex-wrap:wrap;margin-top:8px;font-size:14px}.seo-links a{color:inherit;opacity:.85}
 </style>
 <!-- 常見問題給 Google 看的版本：改了頁面上的「常見問題」，這裡也要一起改 -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "要換掉我現在的 LINE 官方帳號嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不用。接在你現在的官方帳號上，客人加的好友、聊天紀錄都還在。"}}, {"@type": "Question", "name": "回客跟其他預約系統差在哪？", "acceptedAnswer": {"@type": "Answer", "text": "一般預約系統讓客人自己選時間、自動提醒。回客也有，另外多了三件事：一、加購 AI 後，客人在 LINE 聊天問的價錢、空檔、地址，AI 會直接回、直接約好、算好定金，不用客人自己點預約頁；二、定金截圖掛在那筆預約上，取消時保留、扣多少照你的規則自動算；三、薪資照每位老師不同的抽成算、流水帳每天對帳，是一間實體店每天用、一路改出來的。"}}, {"@type": "Question", "name": "老師很多，價錢會變貴嗎？", "acceptedAnswer": {"@type": "Answer", "text": "照老師人數算：含 1 位老師年繳每月 $590，每多 1 位 ＋$350；加 AI 客服另外照則數加。一人工作室只要預約表 $390（含線上預約、定金、提醒、簡單結帳和每月收入），想要 AI 自動回覆也可以加購（輕量合計 $780）；含 AI 客服前 30 家一直續約都是 $790（一般價 $980）。目前購買方案敬請期待，先開放免費試用，試用店家可以優先購買。"}}, {"@type": "Question", "name": "我用免費行事曆記預約就好，預約版差在哪？", "acceptedAnswer": {"@type": "Answer", "text": "行事曆只有你自己看得到。預約版讓客人從 LINE 自己選時間、付定金，前一天自動提醒，客人按「確認會到」；來了直接結帳扣定金，每個月收多少、每位客人花多少都幫你記好。"}}, {"@type": "Question", "name": "要下載 App 嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不用。後台用瀏覽器開，手機、平板、電腦都可以；客人在 LINE 裡就能預約。"}}, {"@type": "Question", "name": "店員會看到客人的電話嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以設定。店員帳號看不到完整手機號碼，老闆和店長才看得到，每個人做了什麼也有操作紀錄。"}}, {"@type": "Question", "name": "AI 會不會亂回客人？", "acceptedAnswer": {"@type": "Answer", "text": "AI 只照你設定的價目和規定回答，不確定的、客訴的會轉給真人，並通知店員。你也可以隨時一鍵暫停。"}}, {"@type": "Question", "name": "可以開發票、刷卡嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以客製串接電子發票和線上刷卡（例如綠界、藍新、ezPay），依店家需求另外報價。金流和發票帳號由店家自己申請，手續費由店家負擔。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "要換掉我現在的 LINE 官方帳號嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不用。接在你現在的官方帳號上，客人加的好友、聊天紀錄都還在。"}}, {"@type": "Question", "name": "回客跟其他預約系統差在哪？", "acceptedAnswer": {"@type": "Answer", "text": "一般預約系統讓客人自己選時間、自動提醒。回客也有，另外多了三件事：一、加購 AI 後，客人在 LINE 聊天問的價錢、空檔、地址，AI 會直接回、直接約好、算好定金，不用客人自己點預約頁；二、定金截圖掛在那筆預約上，取消時保留、扣多少照你的規則自動算；三、薪資照每位老師不同的抽成算、流水帳每天對帳，是一間實體店每天用、一路改出來的。"}}, {"@type": "Question", "name": "老師很多，價錢會變貴嗎？", "acceptedAnswer": {"@type": "Answer", "text": "照老師人數算：含 1 位老師年繳每月 $590，每多 1 位 ＋$350；加 AI 客服另外照則數加。一人工作室只要預約表 $390（含線上預約、定金、提醒、簡單結帳和每月收入），想要 AI 自動回覆也可以加購（輕量合計 $780）；含 AI 客服前 30 家一直續約都是 $790（一般價 $980）。目前購買方案敬請期待，先開放免費試用，試用店家可以優先購買。"}}, {"@type": "Question", "name": "我用免費行事曆記預約就好，預約版差在哪？", "acceptedAnswer": {"@type": "Answer", "text": "行事曆只有你自己看得到。預約版讓客人從 LINE 自己選時間、付定金，前一天自動提醒，客人按「確認會到」；來了直接結帳扣定金，每個月收多少、每位客人花多少都幫你記好。"}}, {"@type": "Question", "name": "要下載 App 嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不用。後台用瀏覽器開，手機、平板、電腦都可以；客人在 LINE 裡就能預約。"}}, {"@type": "Question", "name": "店員會看到客人的電話嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以設定。店員帳號看不到完整手機號碼，老闆和店長才看得到，每個人做了什麼也有操作紀錄。"}}, {"@type": "Question", "name": "AI 會不會亂回客人？", "acceptedAnswer": {"@type": "Answer", "text": "AI 只照你設定的價目和規定回答，不確定的、客訴的會轉給真人，並通知店員。你也可以隨時一鍵暫停。"}}, {"@type": "Question", "name": "可以開發票、刷卡嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以客製串接電子發票和線上刷卡（例如綠界、藍新、ezPay），依店家需求另外報價。金流和發票帳號由店家自己申請，手續費由店家負擔。"}}, {"@type": "Question", "name": "還有其他問題想問？", "acceptedAnswer": {"@type": "Answer", "text": "加回客官方 LINE（@649gkcow）直接傳訊息問我們，申請試用後的確認碼也是在這裡傳。"}}]}</script>
 </head>
 <body>
 
@@ -405,6 +420,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       <a href="#pricing">價格</a>
       <a href="#trial" data-demo>AI 體驗</a>
       <a href="#faq">常見問題</a>
+      <a class="lnk" href="https://line.me/R/ti/p/@649gkcow" target="_blank" rel="noopener">加 LINE 聊聊</a>
     </div>
     <a class="btn p" href="#trial" data-apply>申請免費試用 14 天</a>
   </div>
@@ -416,6 +432,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
     <a href="#trial" role="menuitem"><span>🚀</span>怎麼開始</a>
     <a href="#faq" role="menuitem"><span>❓</span>常見問題</a>
     <a href="#trial" data-apply class="cta" role="menuitem">申請免費試用 14 天</a>
+    <a href="https://line.me/R/ti/p/@649gkcow" target="_blank" rel="noopener" class="lnm" role="menuitem"><span>💬</span>加 LINE 聊聊</a>
   </div>
 </nav>
 
@@ -689,6 +706,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
         <details><summary>店員會看到客人的電話嗎？</summary><p>可以設定。店員帳號看不到完整手機號碼，老闆和店長才看得到，每個人做了什麼也有操作紀錄。</p></details>
         <details><summary>AI 會不會亂回客人？</summary><p>AI 只照你設定的價目和規定回答，不確定的、客訴的會轉給真人，並通知店員。你也可以隨時一鍵暫停。</p></details>
         <details><summary>可以開發票、刷卡嗎？</summary><p>可以客製串接電子發票和線上刷卡（例如綠界、藍新、ezPay），依店家需求另外報價。金流和發票帳號由店家自己申請，手續費由店家負擔。</p></details>
+        <details><summary>還有其他問題想問？</summary><p>加回客官方 LINE（<a href="https://line.me/R/ti/p/@649gkcow" target="_blank" rel="noopener">@649gkcow</a>）直接傳訊息問我們，申請試用後的確認碼也是在這裡傳。</p></details>
       </div>
     </div>
   </div>
@@ -700,8 +718,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
       <h2>讓客人自己約，你專心做客人</h2>
       <p style="margin-top:10px;opacity:.9">加 LINE 跟我們聊聊你的店，我們會幫你看適不適合。</p>
     </div>
-    <div style="display:flex;flex-wrap:wrap;gap:12px">
-      <a class="btn p" href="#contact">加 LINE 聊聊</a>
+    <div class="acts">
+      <div class="lqr"><img src="img/line-qr.svg" alt="回客官方 LINE 的 QR code" width="112" height="112"><div><b>手機掃描加 LINE</b><small>LINE ID：@649gkcow<br>有問題直接傳訊息問我們</small></div></div>
+      <a class="btn ln" href="https://line.me/R/ti/p/@649gkcow" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6C21.3 14.2 22 12.7 22 11c0-4.4-4.5-8-10-8Z"/></svg>加 LINE 聊聊</a>
       <a class="btn g" href="#trial" data-apply>申請免費試用 14 天</a>
     </div>
   </div>
@@ -710,7 +729,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 <footer>
   <div class="wrap">
     <span>© 2026 回客　美業與預約制店家的預約系統＋LINE 自動回覆</span>
-    <div class="seo-links"><a href="nail/">美甲預約系統</a><a href="lash/">美睫預約系統</a><a href="solo/">一人工作室預約系統</a></div>
+    <div class="seo-links"><a href="https://line.me/R/ti/p/@649gkcow" target="_blank" rel="noopener">加 LINE 聊聊 @649gkcow</a><a href="nail/">美甲預約系統</a><a href="lash/">美睫預約系統</a><a href="solo/">一人工作室預約系統</a></div>
   </div>
 </footer>
 
@@ -929,7 +948,7 @@ vs.forEach(v=>io.observe(v))};
 // 等頁面其他東西載完才開始下載影片，手機先看到畫面
 if(document.readyState==='complete')go();else addEventListener('load',go);})();
 </script>
-<div class="stick" id="stick" aria-hidden="true"><a class="btn p" href="https://app.huikeapp.com/apply" target="_blank" rel="noopener" tabindex="-1">申請免費試用 14 天</a></div>
+<div class="stick" id="stick" aria-hidden="true"><a class="btn p" href="https://app.huikeapp.com/apply" target="_blank" rel="noopener" tabindex="-1">申請免費試用 14 天</a><a class="btn ln" href="https://line.me/R/ti/p/@649gkcow" target="_blank" rel="noopener" tabindex="-1" aria-label="加 LINE 聊聊"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6C21.3 14.2 22 12.7 22 11c0-4.4-4.5-8-10-8Z"/></svg>LINE</a></div>
 <script>
 (()=>{const st=document.getElementById('stick');if(!st||!('IntersectionObserver' in window))return;
 const hero=document.querySelector('.hero a[data-apply]')||document.querySelector('a[data-apply]');const fin=document.querySelector('.final');
