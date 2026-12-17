@@ -52,6 +52,15 @@ footer{margin-top:60px;padding:24px 0;border-top:1px solid var(--line);font-size
 .stick{gap:10px}.stick .btn{width:100%;max-width:420px}
 @media(min-width:761px){.stick{display:none}body{padding-bottom:0}}
 </style>
+<!-- Google Analytics（回客官網 G-R0DTD4MDZR）：按申請試用／AI 體驗／加 LINE 會記成事件 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R0DTD4MDZR"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-R0DTD4MDZR');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.href||'';
+var ev=h.indexOf('/apply')>-1||a.hasAttribute('data-apply')?'click_apply':h.indexOf('/demo')>-1||a.hasAttribute('data-demo')?'click_ai_demo':h.indexOf('line.me')>-1?'click_line':'';
+if(ev)gtag('event',ev,{link_text:(a.textContent||'').trim().slice(0,40),page_path:location.pathname});},true);
+</script>
 </head>
 <body>
 <nav><div class="wrap"><a class="logo" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#c8325f" fill-rule="evenodd" d="M24 8h52a16 16 0 0 1 16 16v38a16 16 0 0 1-16 16H44L24 94V78a16 16 0 0 1-16-16V24A16 16 0 0 1 24 8Zm4 18v34h44V26Z"/><rect x="40" y="36" width="20" height="14" rx="4" fill="#2a1520"/></svg>回客</a><a class="btn" href="https://app.huikeapp.com/apply" target="_blank" rel="noopener">免費試用</a></div></nav>
